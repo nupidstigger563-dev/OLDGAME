@@ -1,0 +1,56 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache cargo
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: oldgame-${{ hashFiles('Cargo.toml', 'src/**') }}
+
+      - name: Build release
+        run: cargo build --release
+
+      - name: Fetch portable OpenGL fallback (Mesa)
+        shell: pwsh
+        run: |
+          curl.exe -L -o mesa.7z "https://github.com/pal1000/mesa-dist-win/releases/download/26.3.1/mesa3d-26.3.1-release-msvc.7z"
+          7z x mesa.7z -omesa -y "x64\opengl32.dll" "x64\libgallium_wgl.dll" "x64\libEGL.dll" "x64\libGLESv2.dll" "x64\dxil.dll"
+
+      - name: Package
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force OLDGAME\assets | Out-Null
+          Copy-Item target\release\OLDGAME.exe OLDGAME\
+          Copy-Item assets\data.tsv, assets\icons.bin, assets\map.bin, assets\build_info.txt OLDGAME\assets\
+          Copy-Item assets\sfx OLDGAME\assets\sfx -Recurse
+          Copy-Item mesa\x64\*.dll OLDGAME\
+          Copy-Item "dist_tools\PLAY OLDGAME.bat" OLDGAME\
+          Copy-Item README.md OLDGAME\README.txt
+          Copy-Item LICENSE OLDGAME\LICENSE.txt
+          Compress-Archive -Path OLDGAME -DestinationPath OLDGAME-win64.zip -Force
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OLDGAME-win64
+          path: OLDGAME-win64.zip
+          if-no-files-found: error

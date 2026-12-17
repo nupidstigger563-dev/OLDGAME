@@ -1,4 +1,4 @@
-# OLDGAME — open-world survival sandbox
+﻿# OLDGAME â€” open-world survival sandbox
 
 OLDGAME is a complete, single-binary open-world survival game with a 2019-era
 feel: a huge procedural island, gathering, crafting, base building with
@@ -16,6 +16,28 @@ OLDGAME/
   assets/              packed game data (items, icons, map, sfx)
   mesa/                portable software OpenGL for machines without GPU drivers
 ```
+
+## Downloading without building (Windows)
+
+- **Release .zip:** open the Releases page and grab `OLDGAME-win64.zip`.
+- **Source .zip from GitHub:** Code -> Download ZIP.
+- **CI-built .zip:** Actions -> `build` -> latest green run -> `OLDGAME-win64` artifact. (The artifact needs a GitHub login; the Release .zip does not.)
+
+### Windows blocked it / SmartScreen
+
+Downloaded files get a "Mark of the Web". The launcher clears it for you, but if Windows still blocks:
+
+```powershell
+Get-ChildItem -Recurse -File | Unblock-File
+```
+
+or right-click the zip -> Properties -> **Unblock** before extracting.
+
+### Local build is blocked
+
+1. Use `BUILD OLDGAME.bat` (it sets the cargo path and unblocks files).
+2. If policy still blocks compiling, use the GitHub Actions build above.
+3. Cargo output is `target\release\OLDGAME.exe`; run it from the repo root so `assets\` resolves.
 
 ## Build
 
@@ -99,4 +121,5 @@ installed by the OLDGAME launcher (item definitions, 128px item icons, key
 layout) plus CC0 ground photographs turned into seamless textures. The code is
 original and MIT licensed.
 
-MIT license — see `LICENSE`.
+MIT license â€” see `LICENSE`.
+
