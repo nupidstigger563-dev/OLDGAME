@@ -1,0 +1,688 @@
+shortname	name	kind	stack	cond	craftable	wb	ctime	cout	ingredients	wclass	mag	rdelay	rtime	dmg	speed	dmgkind	ammo	model	heal	healtime	food	water	fuel	smelt	icon	desc
+abovegroundpool	Above Ground Pool	res	1	100.0	1	1	60.0	1	metal.fragments:200;tarp:3;wood:500		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		1	A large wooden pool that can be filled with water.
+ammo.grenadelauncher.buckshot	40mm Shotgun Round	ammo	24	0.0	0	3	10.0	2	metal.fragments:4;gunpowder:15		0	0.5	2.0	0.0	0.0			ball	0.0	1.0	0.0	0.0	0		2	Ammunition for a 40mm Grenade Launcher.
+ammo.grenadelauncher.he	40mm HE Grenade	ammo	12	0.0	0	3	10.0	2	metalpipe:1;gunpowder:30;explosives:1		0	0.5	2.0	55.0	0.0	explosive	blast	ball	0.0	1.0	0.0	0.0	0		3	Ammunition for a 40mm Grenade Launcher.
+ammo.grenadelauncher.smoke	40mm Smoke Grenade	ammo	12	0.0	0	3	10.0	2	metalpipe:1;gunpowder:30		0	0.5	2.0	0.0	0.0			ball	0.0	1.0	0.0	0.0	0		4	Ammunition for a 40mm Grenade Launcher.
+ammo.handmade.shell	Handmade Shell	ammo	64	0.0	1	0	3.0	2	stones:5;gunpowder:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		5	Shoddy ammo with multiple projectiles.
+ammo.nailgun.nails	Nailgun Nails	ammo	64	0.0	1	0	2.0	5	metal.fragments:8		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		6	Standard nailgun ammunition
+ammo.pistol	Pistol Bullet	ammo	128	0.0	1	1	3.0	4	metal.fragments:10;gunpowder:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		7	Ammunition for a Pistol. Loses velocity when fired over long distances resulting in slightly decreased damage.
+ammo.pistol.fire	Incendiary Pistol Bullet	ammo	128	0.0	1	2	3.0	3	metal.fragments:10;gunpowder:10;sulfur:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		8	Slower moving ammunition that deals fire damage. There's a small chance it will start a fire.
+ammo.pistol.hv	HV Pistol Ammo	ammo	128	0.0	1	2	3.0	4	metal.fragments:10;gunpowder:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		9	This ammunition travels faster, resulting in less drop and slightly higher damage when fired over long distances.
+ammo.rifle	5.56 Rifle Ammo	ammo	128	0.0	1	2	3.0	3	metal.fragments:10;gunpowder:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		10	Ammunition for a Rifle. Loses velocity when fired over long distances resulting in slightly decreased damage.
+ammo.rifle.explosive	Explosive 5.56 Rifle Ammo	ammo	128	0.0	1	3	3.0	2	metal.fragments:10;gunpowder:20;sulfur:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		11	This ammo explodes on contact dealing a small amount of fragmentation damage to nearby objects.
+ammo.rifle.hv	HV 5.56 Rifle Ammo	ammo	128	0.0	1	3	3.0	3	metal.fragments:10;gunpowder:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		12	This ammunition travels faster, resulting in less drop and slightly higher damage when fired over long distances.
+ammo.rifle.incendiary	Incendiary 5.56 Rifle Ammo	ammo	128	0.0	1	3	3.0	2	metal.fragments:10;gunpowder:10;sulfur:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		13	Slower moving ammunition that deals fire damage. There's a small chance it will start a fire.
+ammo.rocket.basic	Rocket	ammo	3	0.0	1	3	10.0	1	metalpipe:2;gunpowder:150;explosives:10		0	0.5	2.0	75.0	0.0	explosive	blast		0.0	1.0	0.0	0.0	0		14	Ammunition for a Rocket Launcher. A short to medium range self-propelled, unguided rocket which deals large splash damage on impact.
+ammo.rocket.fire	Incendiary Rocket	ammo	3	0.0	1	2	10.0	1	metalpipe:2;gunpowder:150;lowgradefuel:75		0	0.5	2.0	10.0	0.0	explosive	blast		0.0	1.0	0.0	0.0	0		15	Creates flames upon impact.
+ammo.rocket.hv	High Velocity Rocket	ammo	3	0.0	1	2	10.0	1	metalpipe:1;gunpowder:100		0	0.5	2.0	30.0	0.0	explosive	blast		0.0	1.0	0.0	0.0	0		16	Fast moving rocket ammunition. Short to medium range self-propelled, unguided rocket which deals large splash damage on impact but less damage than a normal rocket.
+ammo.rocket.sam	SAM Ammo	ammo	1000	0.0	1	2	10.0	6	metalpipe:1;gunpowder:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		17	Ammunition for a SAM Site. This missile contains a rudimentary guidance system to help it navigate through strong winds.
+ammo.rocket.smoke	Smoke Rocket WIP!!!!	ammo	3	0.0	0	0	10.0	1	metal.fragments:80;gunpowder:200;lowgradefuel:25		0	0.5	2.0	10.0	0.0	explosive	blast		0.0	1.0	0.0	0.0	0		18	Emits thick, visibility blocking smoke upon impact.
+ammo.shotgun	12 Gauge Buckshot	ammo	64	0.0	1	2	3.0	2	metal.fragments:5;gunpowder:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		19	Ammunition for a Shotgun.
+ammo.shotgun.fire	12 Gauge Incendiary Shell	ammo	64	0.0	1	2	3.0	2	metal.fragments:5;gunpowder:10;sulfur:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		20	Incendiary Shotgun Ammunition
+ammo.shotgun.slug	12 Gauge Slug	ammo	32	0.0	1	2	3.0	2	metal.fragments:5;gunpowder:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		21	Single large projectile for a Shotgun.
+ammo.snowballgun	Snowball Gun Ammo	ammo	128	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		22	
+antiradpills	Anti-Radiation Pills	med	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		23	Taking these pills will lower your radiation level. WARNING: May cause extreme dehydration.
+apple	Apple	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				2.0	1.0	30.0	15.0	0		24	An Apple. Eating it provides a small boost to health, hunger, and thirst.
+apple.spoiled	Rotten Apple	food	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				2.0	1.0	15.0	2.0	0		25	A rotten apple. Eating it currently provides a tiny boost to health, hunger, and thirst.
+arcade.machine.chippy	Chippy Arcade Game	res	1	100.0	1	1	30.0	1	metal.refined:10;gears:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		26	An Arcade Machine
+arrow.bone	Bone Arrow	ammo	64	0.0	1	0	3.0	3	wood:25;bone.fragments:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		27	An Arrow equipped with a large bone arrowhead making it very easy to hit targets at the expense of damage
+arrow.fire	Fire Arrow	ammo	64	0.0	1	1	3.0	2	wood:20;cloth:2;lowgradefuel:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		28	A fuel soaked arrow, ignite it by aiming.
+arrow.hv	High Velocity Arrow	ammo	64	0.0	1	1	3.0	2	wood:20;metal.fragments:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		29	Lighter, faster arrow that deals less damage.
+arrow.wooden	Wooden Arrow	ammo	64	0.0	1	0	3.0	2	wood:25;stones:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		30	An arrow for a Hunting Bow and Crossbow.
+attire.banditguard	Bandit Guard Gear	attire	1	0.0	0	0	1.0	1	tarp:5;sewingkit:2;metal.refined:8		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		31	A bandit guard suit
+attire.bunny.onesie	Bunny Onesie	attire	1	0.0	0	0	1.0	1	cloth:40		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		32	A Bunny Onesie. Grants additional Egg Vision allowing you to detect more eggs during an Easter egg hunt.
+attire.bunnyears	Bunny Ears	attire	1	0.0	0	0	30.0	1	cloth:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		33	Bunny Ears. Grants additional Egg Vision allowing you to detect more eggs during an Easter egg hunt.
+attire.hide.boots	Hide Boots	attire	1	0.0	1	0	30.0	1	leather:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		34	Simple hide boots, made with common materials. Basic all-round protection.
+attire.hide.helterneck	Hide Halterneck	attire	1	0.0	1	0	30.0	1	leather:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		35	A Halterneck made from the hide of an animal.
+attire.hide.pants	Hide Pants	attire	1	0.0	1	0	30.0	1	leather:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		36	Trousers made from the hide of an animal. Moderate protection against animal attacks.
+attire.hide.poncho	Hide Poncho	attire	1	250.0	1	0	30.0	1	leather:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		37	Primitive armour for the chest made from animal skin. One size fits all. Offers some basic protection from damage and the elements.
+attire.hide.skirt	Hide Skirt	attire	1	0.0	1	0	30.0	1	leather:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		38	Simple hide skirt, made with common materials. Basic all-round protection.
+attire.hide.vest	Hide Vest	attire	1	0.0	1	0	30.0	1	leather:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		39	Simple hide vest, made with common materials. Basic all-round protection.
+attire.nesthat	Nest Hat	attire	1	0.0	0	1	30.0	1	cloth:10;skull.wolf:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		40	An extremely silly easter nest hat with googly eyes.
+attire.reindeer.headband	Reindeer Antlers	attire	1	0.0	0	0	30.0	1	cloth:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		41	A festive reindeer antlers headband and nose.
+autoturret	Auto Turret	deploy	1	100.0	1	2	45.0	1	targeting.computer:1;cctv.camera:1;metal.refined:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		42	This automated electric sentry turret will engage and neutralize any moving targets it has line of sight to. You must equip it with a projectile weapon and the corresponding ammunition. Note : The turret will search for targets in a 180 degree arc facing *you* when you place it. Requires 10 power.
+axe.salvaged	Salvaged Axe	res	1	500.0	1	2	30.0	1	metalpipe:1;metalblade:5		0	0.5	2.0	40.0	0.0	melee	melee		0.0	1.0	0.0	0.0	0		43	A high-yield resource gathering axe. Slower than the Hatchet.
+bandage	Bandage	med	3	0.0	1	0	5.0	1	cloth:4		0	0.5	2.0	0.0	0.0				5.0	4.0	0.0	0.0	0		44	Heal yourself or others with this bandage. Left-click heals you, right-click heals a target.
+barrelcostume	A Barrel Costume	attire	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		45	A stupid barrel costume, so you can hide like a pro..p
+barricade.concrete	Concrete Barricade	deploy	10	0.0	1	2	30.0	1	stones:200		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		46	A barricade made out of Stones.
+barricade.metal	Metal Barricade	deploy	10	0.0	1	2	30.0	1	metal.fragments:200;metalblade:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		47	A tough metal barricade with barbed wire, made from Metal Fragments. The barbed wire causes damage and will also slow player movement.
+barricade.sandbags	Sandbag Barricade	deploy	20	0.0	1	1	10.0	1	stones:50;cloth:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		48	A protective barricade made out of Sand Bags. Deploy another one on top to build it higher, up to a sandbag pillbox.
+barricade.stone	Stone Barricade	deploy	10	0.0	1	0	30.0	1	stones:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		49	A protective barricade made out of Stones.
+barricade.wood	Wooden Barricade	deploy	10	0.0	1	0	30.0	1	wood:300;rope:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		50	A wooden barricade. Will hurt players and animals that run into it.
+barricade.wood.cover	Wooden Barricade Cover	deploy	3	0.0	1	0	25.0	1	wood:250		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		51	Perfect for cover when engaging in gun fights. Decays rapidly when placed outside of building privilege.
+barricade.woodwire	Barbed Wooden Barricade	deploy	10	0.0	1	1	30.0	1	wood:300;metal.fragments:50;rope:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		52	A wooden barricade with barbed wire, made of Wood and Metal Fragments. The barbed wire causes damage and will also slow player movement.
+battery.small	Battery - Small	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		53	A Battery.
+bbq	Barbeque	deploy	1	100.0	1	0	30.0	1	metal.fragments:40;wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		54	A makeshift Barbeque. You can cook significant amounts of food with this.
+beachchair	Beach Chair	res	1	0.0	1	1	30.0	1	wood:50;metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		55	The Beach Chair is the best way to relax, whether it's by the pool or on the beach.
+beachparasol	Beach Parasol	res	1	0.0	1	0	30.0	1	cloth:20;metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		56	A large umbrella that will shield you from the sun.
+beachtable	Beach Table	res	1	0.0	1	0	30.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		57	A small table to hold your drinks while relaxing.
+beachtowel	Beach Towel	res	1	100.0	1	0	30.0	1	cloth:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		58	A colourful beach towel. Placing this will give you a location to respawn.
+bearmeat	Raw Bear Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	10.0	3.0	0		59	Raw Bear Meat. Eating it will damage your health, try cooking it first.
+bearmeat.burned	Burnt Bear Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				1.0	1.0	25.0	0.0	0		60	Bear Meat that has been overcooked.
+bearmeat.cooked	Cooked Bear Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				5.0	1.0	100.0	1.0	0		61	Delicious Bear Meat, Eating it will restore some health, hunger, and thirst.
+bed	Bed	deploy	1	100.0	1	1	30.0	1	cloth:60;metal.fragments:100;sewingkit:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		62	A Bed. Placing this will give you a place to respawn and can be used much more frequently than a sleeping bag. Note: Must be placed inside a building.
+black.berry	Black Berry	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	5.0	2.0	0		63	A black berry.
+black.raspberries	Black Raspberries	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				10.0	1.0	40.0	20.0	0		64	Black Raspberries picked from berry bushes. Eating it provides a small boost to health, hunger, and thirst.
+bleach	Bleach	res	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		65	A powerful oxidizing agent. Can be used as a disinfectant.
+blood	Blood	med	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		66	Used in creation of medkits.
+blue.berry	Blue Berry	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	5.0	2.0	0		67	A blue berry. Can be eaten or used in mixing table recipes to create teas.
+blueberries	Blueberries	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				10.0	1.0	30.0	20.0	0		68	Blueberries picked from berry bushes. Eating it provides a small boost to health, hunger, and thirst.
+blueprintbase	Blueprint	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		69	Blueprint
+bone.armor.suit	Bone Armor	attire	1	100.0	1	0	30.0	1	cloth:15;bone.fragments:70		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		70	A primitive suit of armor made of bones, weak protection from damage and the elements but better than nothing.
+bone.club	Bone Club	weapon	1	80.0	1	0	10.0	1	bone.fragments:20		0	0.5	2.0	12.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		71	A blunt weapon made from a femur. All around basic gathering tool.
+bone.fragments	Bone Fragments	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		72	Extracted from animal carcass.  Used as a raw material to make bone weapons and armour.
+boogieboard	Boogie Board	res	1	0.0	1	1	30.0	1	metal.fragments:75;tarp:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		73	Use the boogie board to catch some sick waves.
+boots.frog	Frog Boots	attire	1	0.0	1	0	1.0	1	tarp:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		74	Thank you for playing the game through its early access run. Enjoy these boots made from radiation resistant frog rubber.
+botabag	Bota Bag	res	1	0.0	1	0	15.0	1	cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		75	A canteen used to carry Water. Left click to drink, right click to fill from water sources, or to pour out.
+bow.compound	Compound Bow	weapon	1	60.0	1	1	30.0	1	wood:100;metal.fragments:75;rope:2	CompoundBowWeapon	1	1.25	1.0	40.0	70.0	gun	arrow.bone	bow	0.0	1.0	0.0	0.0	0		76	A very powerful bow. Can only be fully drawn while stationary. Keep still for bonus damage and speed.
+bow.hunting	Hunting Bow	weapon	1	50.0	1	0	30.0	1	wood:200;cloth:50	BowWeapon	1	1.25	1.0	40.0	70.0	gun	arrow.bone	bow	0.0	1.0	0.0	0.0	0		77	Hunting Bow, useful for short to medium range combat and hunting.
+box.repair.bench	Repair Bench	deploy	1	0.0	1	1	30.0	1	metal.fragments:125		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		78	You can repair your items here for a fraction of their construction cost. You may also use this to apply new skins to existing items.
+box.wooden	Wood Storage Box	deploy	1	100.0	1	0	15.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		79	Keep your things in this wooden storage box. Stores up to 18 items.
+box.wooden.large	Large Wood Box	deploy	1	100.0	1	0	30.0	1	wood:250;metal.fragments:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		80	Keep your things in this wooden storage box. Stores up to 48 items.
+bucket.helmet	Bucket Helmet	attire	1	200.0	1	1	30.0	1	metal.fragments:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		81	A Bucket Helmet. It provides a level of regional protection from inflicted damage.
+bucket.water	Water Bucket	tool	1	150.0	1	0	30.0	1	metal.fragments:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		82	A bucket for transporting water or other liquids.
+building.planner	Building Plan	tool	1	0.0	1	0	15.0	1	wood:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		83	A building plan. You can use this to craft buildings - right click when equipped for more options.
+burlap.gloves	Leather Gloves	attire	1	0.0	1	0	30.0	1	leather:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		84	Gloves made out of leather, offers a small amount of protection to the upper body.
+burlap.gloves.new	Burlap Gloves	attire	1	0.0	1	0	15.0	1	cloth:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		85	Basic burlap gloves, offering protection from the elements
+burlap.headwrap	Burlap Headwrap	attire	1	0.0	1	0	15.0	1	cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		86	A Headwrap made out of burlap.
+burlap.shirt	Burlap Shirt	attire	1	0.0	1	0	15.0	1	cloth:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		87	A Shirt made out of burlap.
+burlap.shoes	Burlap Shoes	attire	1	0.0	1	0	15.0	1	cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		88	Shoes made out of burlap.
+burlap.trousers	Burlap Trousers	attire	1	0.0	1	0	15.0	1	cloth:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		89	Trousers made out of burlap.
+cactusflesh	Cactus Flesh	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				3.0	1.0	5.0	20.0	0		90	Flesh of a Cactus, contains water.
+cakefiveyear	Birthday Cake	res	1	10.0	0	0	1.0	1			0	0.5	2.0	15.0	0.0	melee	melee		10.0	1.0	100.0	1.0	0		91	A very special and happy birthday to Rust!
+campfire	Camp Fire	deploy	1	0.0	1	0	30.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		92	A small camp fire. Provides warmth and light, and you can cook with it.
+can.beans	Can of Beans	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				4.0	1.0	100.0	25.0	0		93	Beans found as loot. Eating it provides a small boost to health, hunger, and thirst.
+can.beans.empty	Empty Can Of Beans	res	10	0.0	0	0	1.0	1	metal.fragments:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		94	An empty Can of Beans. Can be smelted into Metal Fragments.
+can.tuna	Can of Tuna	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				2.0	1.0	50.0	15.0	0		95	Chunked tuna found as loot. Eating it provides a small boost to health, hunger, and thirst.
+can.tuna.empty	Empty Tuna Can	res	10	0.0	0	0	1.0	1	metal.fragments:16		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		96	An empty Can of Tuna. Can be smelted into Metal Fragments.
+candycane	Candy Cane	food	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		97	A very old candy cane from 2014
+candycaneclub	Candy Cane Club	weapon	1	100.0	0	0	1.0	1			0	0.5	2.0	18.0	0.0	melee	melee	tool	16.0	1.0	300.0	100.0	0		98	Smash some faces with this large piece of candy
+car.key	Car Key	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		99	A key to a car, created at a vehicle lift. Keep this item safe; if lost you'll be unable to drive the car again!
+carburetor1	Low Quality Carburetor	res	5	60.0	1	1	10.0	1	metal.fragments:40		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		100	A low quality carburetor for a combustion engine. Mixes air and fuel to the proper ratio.
+carburetor2	Medium Quality Carburetor	res	5	100.0	1	2	10.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		101	A medium quality carburetor for a combustion engine. Mixes air and fuel to the proper ratio.
+carburetor3	High Quality Carburetor	res	5	140.0	1	3	10.0	1	metal.fragments:170		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		102	A high quality carburetor for a combustion engine. Mixes air and fuel to the proper ratio.
+cardtable	Card Table	res	1	0.0	0	0	30.0	1	wood:400;metal.fragments:400		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		103	A table for playing card games
+cctv.camera	CCTV Camera	res	64	0.0	0	3	1.0	1	techparts:3;metal.refined:3		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		104	A CCTV Camera system can be used for realtime surveillance and security around your base when powered and paired with the Computer Station.
+ceilinglight	Ceiling Light	deploy	10	0.0	1	1	30.0	1	metal.fragments:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		105	A small ceiling mounted light source.
+chainsaw	Chainsaw	tool	1	100.0	1	2	30.0	1	metal.refined:5;gears:2;metalblade:6		0	0.5	2.0	12.0	0.0	melee	melee		0.0	1.0	0.0	0.0	0		106	A Chainsaw. Very effective at cutting trees in addition to soft fleshy objects. Requires Low Grade Fuel to run.
+chair	Chair	deploy	5	0.0	1	1	30.0	1	wood:50;metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		107	Every home needs a chair. A decorative item which provides comfort while seated.
+charcoal	Charcoal	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	1		108	Byproduct from campfires and furnaces used for crafting gunpowder.
+chicken.burned	Burnt Chicken	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				2.0	1.0	10.0	0.0	0		109	Burned chicken. Eating it will damage your health.
+chicken.cooked	Cooked Chicken	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				10.0	1.0	40.0	3.0	0		110	Cooked chicken. Eating it will restore some health, hunger, and thirst.
+chicken.raw	Raw Chicken Breast	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	20.0	0.0	0		111	Raw chicken breast. Eating it will damage your health, try cooking it first.
+chicken.spoiled	Spoiled Chicken	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	10.0	2.0	0		112	Spoiled Chicken. Eating it will damage your health.
+chineselantern	Chinese Lantern	res	1	100.0	1	0	30.0	1	cloth:25;lowgradefuel:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		113	A decorative Paper lantern
+chocholate	Chocolate Bar	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		114	Chocolate Bar found as loot. Eating it provides a small boost to health, hunger, and thirst.
+chocolate	Chocolate Bar	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				2.0	1.0	100.0	1.0	0		115	Chocolate Bar found as loot. Eating it provides a small boost to health, hunger, and thirst.
+clatter.helmet	Clatter Helmet	attire	1	0.0	1	0	30.0	1	metal.fragments:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		116	Special helmet for players who own Clatter and have played for at least 30 minutes, replaces the bucket helmet.
+clone.black.berry	Black Berry Clone	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		117	A clipping of a Black Berry Plant.
+clone.blue.berry	Blue Berry Clone	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		118	A clipping of a Blue Berry Plant.
+clone.corn	Corn Clone	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		119	A Clipping of a Corn Plant.
+clone.green.berry	Green Berry Clone	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		120	A clipping of a Green Berry Plant.
+clone.hemp	Hemp Clone	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		121	A clipping of a hemp plant.
+clone.potato	Potato Clone	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		122	A Clipping of a Potato Plant.
+clone.pumpkin	Pumpkin Plant Clone	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		123	A Clipping of a pumpkin plant.
+clone.red.berry	Red Berry Clone	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		124	A clipping of a Red Berry Plant.
+clone.white.berry	White Berry Clone	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		125	A clipping of a White Berry Plant.
+clone.yellow.berry	Yellow Berry Clone	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		126	A clipping of a Yellow Berry Plant.
+cloth	Cloth	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		127	Cloth from an animal or a Hemp Bush. Used in many clothing items, weapons, and more.
+coal	Coal :(	res	1	0.0	0	0	1.0	1	crude.oil:4;stones:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	1		128	Crappy Holidays!
+coffeecan.helmet	Coffee Can Helmet	attire	1	200.0	1	2	30.0	1	cloth:15;metal.fragments:60;sewingkit:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		129	A Coffee Can Helmet. It provides a level of regional protection from inflicted damage.
+coffin.storage	Coffin	res	1	100.0	0	0	30.0	1	wood:800		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		130	An old wooden coffin, can store up to 42 items
+composter	Composter	deploy	1	100.0	1	0	30.0	1	tarp:2;wood:200		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		131	Produces fertilizer from compostable items.
+computerstation	Computer Station	res	1	100.0	1	2	30.0	1	metal.refined:5;targeting.computer:1;electric.rf.broadcaster:1;electric.rf.receiver:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		132	A Computer station for remote control access
+corn	Corn	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				6.0	1.0	75.0	10.0	0		133	An ear of corn. Eating it provides a small boost to health, hunger, and thirst.
+crankshaft1	Low Quality Crankshaft	res	5	60.0	1	1	10.0	1	metal.fragments:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		134	A low quality crankshaft for a combustion engine. Converts piston movement into rotational motion.
+crankshaft2	Medium Quality Crankshaft	res	5	100.0	1	2	10.0	1	metal.fragments:70		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		135	A medium quality crankshaft for a combustion engine. Converts piston movement into rotational motion.
+crankshaft3	High Quality Crankshaft	res	5	140.0	1	3	10.0	1	metal.fragments:120		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		136	A high quality crankshaft for a combustion engine. Converts piston movement into rotational motion.
+cratecostume	Crate Costume	attire	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		137	A sneaky crate costume. Use with a friend to expertly troll other players
+crossbow	Crossbow	weapon	1	100.0	1	1	30.0	1	wood:200;metal.fragments:75;rope:2	CrossbowWeapon	1	1.0	3.5999999046325684	48.00000190734863	85.0	gun	arrow.bone	crossbow	0.0	1.0	0.0	0.0	0		138	A very accurate ranged weapon.
+crude.oil	Crude Oil	res	500	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		139	Raw Oil out of the ground, must be refined in a refinery to be used.
+cupboard.tool	Tool Cupboard	deploy	1	1.0	1	0	30.0	1	wood:1000		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		140	Placing and authorising with the cupboard will make it so only you can build in a 50 meter radius of it. If you want your friends to build, they'll need to auth too. You should protect this.
+cursedcauldron	Cursed Cauldron	res	1	0.0	1	0	25.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		141	A spooky cast iron cauldron with a green goo.
+deer.skull.mask	Bone Helmet	attire	1	100.0	1	0	30.0	1	cloth:15;bone.fragments:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		142	A primitive helmet made from bone. Moderate protection from projectiles and melee damage.
+deermeat.burned	Burnt Deer Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				2.0	1.0	10.0	0.0	0		143	Burned Deer Meat. Eating it will damage your health.
+deermeat.cooked	Cooked Deer Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				10.0	1.0	40.0	3.0	0		144	Cooked Deer Meat. Eating it will restore some health, hunger, and thirst.
+deermeat.raw	Raw Deer Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	20.0	0.0	0		145	Raw Deer Meat. Eating it will damage your health, try cooking it first.
+diesel_barrel	Diesel Fuel	res	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		146	Suitable fuel to power quarries and the giant excavator.
+diving.fins	Diving Fins	attire	1	0.0	0	0	1.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		147	Diving Fins. Significantly boosts your speed underwater but greatly reduces mobility on land.
+diving.mask	Diving Mask	attire	1	0.0	0	0	1.0	1	metal.fragments:70		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		148	A diving mask that provides clear vision under water at the cost of reduced peripheral vision.
+diving.tank	Diving Tank	attire	1	600.0	0	0	1.0	1	metal.refined:6;metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		149	An oxygen tank that enables breathing under water for a period of time. Can be refilled at a workbench or repair bench.
+diving.wetsuit	Wetsuit	attire	1	0.0	0	0	1.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		150	A Wetsuit providing protection from frigid waters.
+door.closer	Door Closer	deploy	1	0.0	0	0	15.0	1	metal.fragments:50;metalspring:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		151	Automatically closes your doors when left open.
+door.double.hinged.metal	Sheet Metal Double Door	deploy	1	100.0	1	0	30.0	1	metal.fragments:200		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		152	Medium strength door, vulnerable to explosives.
+door.double.hinged.toptier	Armored Double Door	deploy	1	100.0	1	3	30.0	1	metal.refined:25;gears:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		153	Extremely strong door with a hatch to see and shoot out of.
+door.double.hinged.wood	Wood Double Door	deploy	1	100.0	1	0	30.0	1	wood:350		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		154	A Cheap door to secure your base. Its vulnerability to fire and weak explosive resistance makes the door a temporary solution to securing your base. Due to its flaws you should look at upgrading to a higher tier door such as Sheet Metal.  The Wooden Door can take two kinds of locks the basic Key Lock and the Code Lock. To pick up the door, remove any locks and open, hold down the E (USE) key and select 'Pickup'.
+door.hinged.industrial.a	Industrial Door	res	1	100.0	0	0	30.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		155	A red industrial door with a window.
+door.hinged.metal	Sheet Metal Door	deploy	1	100.0	1	0	30.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		156	Medium strength door, vulnerable to explosives.
+door.hinged.toptier	Armored Door	deploy	1	100.0	1	3	30.0	1	metal.refined:20;gears:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		157	Extremely strong door with a hatch to see and shoot out of.
+door.hinged.wood	Wooden Door	deploy	1	100.0	1	0	30.0	1	wood:300		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		158	A Cheap door to secure your base. Its vulnerability to fire and weak explosive resistance makes the door a temporary solution to securing your base. Due to its flaws you should look at upgrading to a higher tier door such as Sheet Metal.  The Wooden Door can take two kinds of locks the basic Key Lock and the Code Lock. To pick up the door, remove any locks and open, hold down the E (USE) key and select 'Pickup'.
+door.key	Door Key	tool	1	0.0	0	0	0.10000000149011612	1	wood:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		159	A key to a door, created from a Lock. Keep this item safe; if lost you'll be unable to open the door again!
+dragondoorknocker	Dragon Door Knocker	res	1	100.0	1	0	30.0	1	metal.fragments:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		160	A heavy brass door knocker
+drone	Drone	res	1	100.0	1	2	30.0	1	metal.fragments:200;cctv.camera:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		161	A remote controlled drone operated from the Computer station with a limited range. Easily damaged from impacts.
+dropbox	Drop Box	deploy	5	0.0	1	1	30.0	1	metal.fragments:200		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		162	This item can be deployed on walls so that players can input items from the exterior of the building for safe keeping. You can only access the submitted contents of the Drop Box from the rear.
+drumkit	Junkyard Drum Kit	res	1	0.0	1	1	30.0	1	wood:200;metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		163	An array of pots, pans and buckets that passes as a serviceable Drum Kit. Three cymbals, some Tom Drums and a Kick Drum means you can easily lay down a beat.
+ducttape	Duct Tape	res	20	0.0	0	3	1.0	1	glue:1;cloth:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		164	A versatile adhesive tape reinforced with cloth.
+easter.bronzeegg	Bronze Egg	res	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		165	A Bronze Egg. Open for a surprise or collect 10 to upgrade to a silver egg.
+easter.goldegg	Gold Egg	res	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		166	A Gold Egg. Containing the best easter loot.
+easter.paintedeggs	Painted Egg	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		167	Some simple painted eggs. Collect 10 to upgrade to a bronze egg
+easter.silveregg	Silver Egg	res	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		168	A Silver Egg. Contains medium level loot, Collect 10 to upgrade to a gold Egg
+easterbasket	Egg Basket	res	1	0.0	0	0	1.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		169	An easter egg basket. Equip to pick up eggs during an easter egg hunt with left click. Use right click to throw
+easterdoorwreath	Easter Door Wreath	res	1	100.0	1	0	30.0	1	cloth:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		170	A beautiful, hand crafted Easter themed door wreath.
+electric.andswitch	AND Switch	res	5	0.0	1	2	30.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		171	A logic gate that allows electrical passthrough if BOTH inputs receives power, passthrough amount is the greater of either power source
+electric.audioalarm	Audio Alarm	res	5	0.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		172	A speaker which will emit a loud warning alarm when powered
+electric.battery.rechargable.large	Large Rechargeable Battery	res	1	100.0	1	2	30.0	1	metal.refined:10;techparts:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		173	A Large Rechargeable Battery. Must have a minimum charge of 5 seconds to discharge. Can be wired in series. Charging rate is dependant on power in, with a maximum of 80% efficiency.
+electric.battery.rechargable.medium	Medium Rechargeable Battery	res	1	100.0	1	2	30.0	1	metal.refined:5;techparts:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		174	A Medium Rechargable Battery. Must have a minimum charge of 5 seconds to discharge. Can be wired in series. Charging rate is dependant on power in, with a maximum of 80% efficiency.
+electric.battery.rechargable.small	Small Rechargeable Battery	res	1	100.0	1	1	30.0	1	metal.refined:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		175	A small rechargable battery. Must have a minimum charge of 5 seconds to discharge. Can be wired in series. Charging rate is dependant on power in, with a maximum of 80% efficiency.
+electric.blocker	Blocker	res	5	0.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		176	This object prevents passthrough while power is received through its second input.
+electric.button	Button	res	5	0.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		177	A simple electric button.
+electric.cabletunnel	Cable Tunnel	res	1	0.0	0	3	30.0	1	metal.refined:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		178	Allows you to pass a cable through a wall. Each input will forward the amount it receives to the corresponding output on the other side.
+electric.counter	Counter	res	5	0.0	1	2	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		179	A basic cathode ray tube screen combined with an incremental counter. Can display power received, or can count upwards and allow passthrough when a target is reached.
+electric.doorcontroller	Door Controller	res	5	0.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		180	A Door Controller. Will manipulate the state of the closest door when it receives power
+electric.flasherlight	Flasher Light	res	5	0.0	1	1	30.0	1	metal.fragments:120		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		181	A flashing blue light
+electric.fuelgenerator.small	Small Generator	res	1	100.0	1	2	30.0	1	metal.refined:5;gears:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		182	A small electric generator powered by Low Grade Fuel that outputs 40 power.
+electric.generator.small	Test Generator	res	1	100.0	0	2	30.0	1	metal.refined:25;gears:4;metalpipe:2;fuse:4		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		183	A Mailbox that accepts notes. Only you can access the mail due to a one way slit.
+electric.hbhfsensor	HBHF Sensor	res	5	0.0	1	2	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		184	A Heartbeat, Breathing, Humidity and Footstep sensor. Passthrough is equal to the number of humans detected in a 10m radius
+electric.heater	Electric Heater	res	5	0.0	1	1	30.0	1	metal.fragments:200		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		185	Provides warmth in a radius when on
+electric.igniter	Igniter	res	3	100.0	1	0	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		186	Ignites nearby objects such as furnaces and campfires when power is received
+electric.laserdetector	Laser Detector	res	5	0.0	1	2	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		187	A gate which allows power to flow while a player is in the beam
+electric.orswitch	OR Switch	res	5	0.0	1	1	30.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		188	A logic gate that allows electrical passthrough if EITHER input receives power, passthrough amount is the greater of either power source
+electric.pressurepad	Pressure Pad	res	1	0.0	1	1	30.0	1	wood:150;metalspring:1;gears:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		189	A gate which allows power to flow while a player is standing on it
+electric.random.switch	RAND Switch	res	5	0.0	1	2	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		190	This switch will allow passthrough based on a random number. Each time the SET input receives power it will roll true or false to allow passthrough
+electric.rf.broadcaster	RF Broadcaster	res	1	0.0	1	2	30.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		191	An RF Broadcaster
+electric.rf.receiver	RF Receiver	res	1	0.0	1	2	30.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		192	An RF Receiver
+electric.simplelight	Simple Light	res	1	0.0	0	0	30.0	1	wood:100;metal.fragments:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		193	A simple debugging light
+electric.sirenlight	Siren Light	res	5	0.0	1	1	30.0	1	metal.fragments:120		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		194	A spinning siren light
+electric.solarpanel.large	Large Solar Panel	res	3	100.0	1	1	30.0	1	metal.refined:5;techparts:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		195	A solar panel which converts sunlight into energy. The amount of energy generated is dependent on the sun's intensity and angle to the panel.
+electric.splitter	Splitter	res	5	0.0	1	1	30.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		196	Splits an electrical signal into 3 multiple signals. the amount passed through is equal to the input amount divided by the number of used output slots.
+electric.sprinkler	Sprinkler	res	10	0.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		197	A small sprinkler that sprays water around it. Requires a hose connection to supply it with water.
+electric.switch	Switch	res	5	0.0	1	1	30.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		198	A simple electric switch.
+electric.teslacoil	Tesla Coil	res	3	100.0	1	2	30.0	1	metal.refined:3;techparts:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		199	An electrical trap that zaps nearby players when powered. More power supplied will result in higher damage. Loses durability with use.
+electric.timer	Timer	res	5	0.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		200	A Timer switch, will pass power through for duration.
+electric.xorswitch	XOR Switch	res	5	0.0	1	1	30.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		201	An exclusive-or logic gate that allows electrical passthrough if ONLY ONE input receives power, passthrough amount is whichever single input is active. If BOTH inputs receive power, passthrough will be zero.
+electrical.branch	Electrical Branch	res	5	0.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		202	This object allows you to branch power off from a main line by a set amount.
+electrical.combiner	Root Combiner	res	5	0.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		203	This object combines two root electrical sources into a single signal. Helpful for stringing together low energy batteries or solar panels to produce higher power output. Can be wired in series, can not be used with any non energy producing electrical components.
+electrical.memorycell	Memory Cell	res	5	0.0	1	2	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		204	A 1 bit storage component. SET input will set the value to 1 CLEAR input sets the value to 0. Output will provide connected power if value is 1, Inverted output will provide connected power if value is 0. This is also known as a D-Type Flip Flop
+elevator	Elevator	deploy	5	100.0	1	2	30.0	1	metal.refined:3;metal.fragments:200;gears:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		205	A powered elevator. Place another elevator above or below this to connect it. Requires power.
+explosive.satchel	Satchel Charge	weapon	10	0.0	1	1	5.0	1	grenade.beancan:4;stash.small:1;rope:1		0	0.5	2.0	200.0	0.0	explosive	blast		0.0	1.0	0.0	0.0	0		206	Small explosive package constructed of beancan grenades. Useful for destroying wood and sheet metal doors.
+explosive.timed	Timed Explosive Charge	weapon	10	0.0	1	3	30.0	1	explosives:20;cloth:5;techparts:2		0	0.5	2.0	550.0	0.0	explosive	blast		0.0	1.0	0.0	0.0	0		207	C4, useful for breaking into bases.
+explosives	Explosives	res	100	0.0	1	3	5.0	1	gunpowder:50;lowgradefuel:3;sulfur:10;metal.fragments:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		208	A component used for crafting C4 and Rockets.
+fat.animal	Animal Fat	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	1		209	Harvested from animals, combine with cloth to create a low quality fuel source.
+fertilizer	Fertilizer	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		210	Helps plants grow by increasing ground condition. Produced in a composter.
+fireplace.stone	Stone Fireplace	res	1	100.0	1	0	30.0	1	stones:500;wood:200		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		211	A stone fireplace to heat your home. Must be placed indoors and against a wall.
+firework.boomer.blue	Blue Boomer	res	20	100.0	1	0	10.0	1	metal.fragments:25;gunpowder:30;lowgradefuel:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		212	A very large mortar type firework with a blue starburst
+firework.boomer.champagne	Champagne Boomer	res	20	100.0	1	0	10.0	1	metal.fragments:30;gunpowder:75;lowgradefuel:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		213	A very large mortar type firework with an massive champagne colored explosion followed by smaller orange starbursts
+firework.boomer.green	Green Boomer	res	20	100.0	1	0	10.0	1	metal.fragments:25;gunpowder:30;lowgradefuel:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		214	A very large mortar type firework with a green starburst
+firework.boomer.orange	Orange Boomer	res	20	100.0	1	0	10.0	1	metal.fragments:25;gunpowder:30;lowgradefuel:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		215	A very large mortar type firework with an orange starburst
+firework.boomer.red	Red Boomer	res	20	100.0	1	0	10.0	1	metal.fragments:25;gunpowder:30;lowgradefuel:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		216	A very large mortar type firework with a red starburst
+firework.boomer.violet	Violet Boomer	res	20	100.0	1	0	10.0	1	metal.fragments:25;gunpowder:30;lowgradefuel:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		217	A very large mortar type firework with a violet starburst
+firework.romancandle.blue	Blue Roman Candle	res	20	100.0	1	0	60.0	1	metal.fragments:25;lowgradefuel:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		218	A small repeating firework, shoots a series of Blue balls into the air
+firework.romancandle.green	Green Roman Candle	res	20	100.0	1	0	60.0	1	metal.fragments:25;lowgradefuel:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		219	A small repeating firework, shoots a series of Green balls into the air
+firework.romancandle.red	Red Roman Candle	res	20	100.0	1	0	60.0	1	metal.fragments:25;lowgradefuel:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		220	A small repeating firework, shoots a series of red balls into the air
+firework.romancandle.violet	Violet Roman Candle	res	20	100.0	1	0	60.0	1	metal.fragments:25;lowgradefuel:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		221	A small repeating firework, shoots a series of Violet balls into the air
+firework.volcano	White Volcano Firework	res	20	100.0	1	0	10.0	1	metal.fragments:20;gunpowder:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		222	Emits a beautiful shower of white sparks
+firework.volcano.red	Red Volcano Firework	res	20	100.0	1	0	10.0	1	metal.fragments:20;gunpowder:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		223	Emits a beautiful shower of red sparks
+firework.volcano.violet	Violet Volcano Firework	res	20	100.0	1	0	10.0	1	metal.fragments:20;gunpowder:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		224	Emits a beautiful shower of Violet sparks
+fish.cooked	Cooked Fish	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				5.0	1.0	60.0	15.0	0		225	Cooked Fish. Eating it provides a small boost to health, hunger, and thirst.
+fish.minnows	Minnows	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				1.0	1.0	10.0	1.0	0		226	A Small group of edible fish.
+fish.raw	Raw Fish	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	5.0	1.0	0		227	Raw Fish.
+fish.troutsmall	Small Trout	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		228	A Small Trout. Good for a few meals.
+fishingrod.handmade	Handmade Fishing Rod	tool	1	100.0	1	0	10.0	1	rope:2;wood:200		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		229	Use [attack2] to cast out the line and wait for a bite. Requires bait.
+fishtrap.small	Survival Fish Trap	res	5	0.0	1	0	30.0	1	wood:200;cloth:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		230	Traps fish, place on the shore and load with bait. The more bait loaded the bigger the chance of catching Trout.
+flamethrower	Flame Thrower	weapon	1	300.0	1	2	40.0	1	metal.refined:15;metalpipe:6;lowgradefuel:100;propanetank:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		231	A Flamethrower. Uses low grade fuel as ammunition.
+flameturret	Flame Turret	deploy	1	100.0	1	1	30.0	1	metal.fragments:200;propanetank:2;gears:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		232	Automated Flame turret. Requires Low Grade Fuel. Sprays flames when triggered.
+flare	Flare	res	5	0.0	1	1	1.0	1	gunpowder:10;metal.fragments:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		233	Light up the night sky with this brand new red flare!
+flashlight.held	Flashlight	tool	1	50.0	1	1	30.0	1	metal.fragments:30		0	0.5	2.0	15.0	0.0	melee	melee		0.0	1.0	0.0	0.0	0		234	A powerful flashlight which illuminates your surroundings and can be used as a weapon.
+floor.grill	Floor grill	deploy	10	100.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		235	A floor grill must be placed in floor frames. Perfect for placing above a large furnace.
+floor.ladder.hatch	Ladder Hatch	deploy	1	100.0	1	2	30.0	1	ladder.wooden.wall:1;metal.fragments:300;gears:3		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		236	A hatch that opens and changes into a ladder.
+floor.triangle.grill	Floor triangle grill	res	10	100.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		237	A floor grill must be placed in floor frames. Perfect for placing above a large furnace.
+floor.triangle.ladder.hatch	Triangle Ladder Hatch	res	1	100.0	1	2	30.0	1	ladder.wooden.wall:1;metal.fragments:300;gears:3		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		238	A hatch that opens and changes into a ladder.
+fluid.combiner	Fluid Combiner	res	5	0.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		239	Combines three separate fluid connections into one connection.
+fluid.splitter	Fluid Splitter	res	5	0.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		240	Splits a fluid connection into three separate connections.
+fluid.switch	Fluid Switch & Pump	res	5	0.0	1	1	30.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		241	A simple switch that enables fluid to pass through. Can be switched on/off manually or via electricity. Can also pump water upwards to higher entities when powered.
+fogmachine	Fogger-3000	res	1	100.0	1	0	15.0	1	metal.fragments:100;lowgradefuel:30;metalpipe:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		242	A Fog machine which runs on low grade fuel. Can be set to fill an area with a dense fog or triggered by motion.
+fridge	Fridge	deploy	1	100.0	1	1	30.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		243	A fridge you can store food into!
+fun.bass	Shovel Bass	res	1	0.0	1	0	20.0	1	wood:50;metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		244	Use this stringed together shovel to play some deep, deep tunes.
+fun.cowbell	Cowbell	res	1	0.0	1	0	20.0	1	metal.fragments:35		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		245	A road sign that's been repurposed to produce some beautiful, calming, percussion.
+fun.flute	Pan Flute	res	1	0.0	1	0	20.0	1	metal.fragments:20;cloth:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		246	A set of repurposed PVC pipes that can be used to play a variety of melodies.
+fun.guitar	Acoustic Guitar	res	1	0.0	1	0	20.0	1	wood:100;cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		247	A classic acoustic guitar, built for jam sessions around campfires at night.
+fun.jerrycanguitar	Jerry Can Guitar	res	1	0.0	1	0	20.0	1	wood:25;metal.fragments:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		248	Take advantage of the unique acoustics of the Jerry Can Guitar to play some rustic tunes.
+fun.tambourine	Canbourine	res	1	0.0	1	0	20.0	1	metal.fragments:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		249	A selection of crumpled cans assembled into a ring to produce some great background percussion.
+fun.trumpet	Plumber's Trumpet	res	1	0.0	1	0	20.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		250	Toot your own horn with this brassy improvised Trumpet.
+fun.tuba	Sousaphone	res	1	0.0	1	0	20.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		251	A collection of used piping that’s been converted into a Tuba. Probably not very hygienic.
+furnace	Furnace	deploy	1	100.0	1	0	30.0	1	stones:200;wood:100;lowgradefuel:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		252	A Furnace. Use it to smelt mined ore.
+furnace.large	Large Furnace	deploy	1	0.0	1	2	40.0	1	stones:500;wood:600;lowgradefuel:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		253	Used to smelt large quantities of ore. Difficult to secure, must be placed on terrain.
+fuse	Electric Fuse	res	10	200.0	0	3	1.0	1	scrap:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		254	An unreliable electric fuse. Will allow electrical passthrough for a period of time.
+gates.external.high.stone	High External Stone Gate	deploy	1	0.0	1	2	35.0	1	stones:3000;gears:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		255	A high stone gate, allowing access in and out of your compound.
+gates.external.high.wood	High External Wooden Gate	deploy	1	0.0	1	1	35.0	1	wood:3000;gears:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		256	A high wooden gate, allowing access in and out of your compound.
+gears	Gears	res	20	0.0	1	3	1.0	1	metal.fragments:25;scrap:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		257	A selection of gears. Some functional, some not.
+geiger.counter	Geiger Counter	tool	1	0.0	0	1	30.0	1	metal.fragments:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		258	A geiger counter used by scientists
+generator.wind.scrap	Wind Turbine	res	1	0.0	1	2	30.0	1	wood:500;metal.refined:10;gears:3;sheetmetal:3		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		259	Converts kinetic energy harvested from the wind into electricity. Amount generated will vary depending on wind speed. Higher altitudes will yield stronger winds.
+ghostsheet	Ghost Costume	attire	1	0.0	0	0	30.0	1	cloth:100;sewingkit:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		260	Definitely not a last minute costume idea.
+giantcandycanedecor	Giant Candy Decor	res	1	100.0	1	0	30.0	1	cloth:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		261	Get into the holiday spirit with this decorative inflated giant candy cane
+giantlollipops	Giant Lollipop Decor	res	1	100.0	1	0	30.0	1	cloth:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		262	Get into the holiday spirit with these decorative giant lollipops
+gloweyes	Glowing Eyes	attire	1	100.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		263	glowing eyes
+glue	Glue	res	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		264	A strong adhesive.
+granolabar	Granola Bar	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				5.0	1.0	60.0	0.0	0		265	Granola Bar found as loot. Eating it provides a small boost to health, hunger.
+gravestone	Gravestone	res	1	100.0	0	0	30.0	1	wood:400		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		266	A Gravestone marking the remains of an unknown soul
+green.berry	Green Berry	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	5.0	2.0	0		267	A green berry. Can be eaten or used in mixing table recipes to create teas.
+grenade.beancan	Beancan Grenade	weapon	4	0.0	1	1	10.0	1	gunpowder:60;metal.fragments:20		0	0.5	2.0	50.0	0.0	explosive	blast	ball	0.0	1.0	0.0	0.0	0		268	An unreliable explosive grenade. Each one has a different length fuse, so you might lose some fingers. Can be used to make satchel charges.
+grenade.f1	F1 Grenade	weapon	3	0.0	1	2	10.0	1	gunpowder:30;metal.fragments:25		0	0.5	2.0	100.0	0.0	explosive	blast	ball	0.0	1.0	0.0	0.0	0		269	A reliable military grenade that can be thrown a short distance. Deadly at close range on detonation.
+grenade.smoke	Smoke Grenade	res	3	0.0	1	2	10.0	1	gunpowder:35;metal.fragments:50		0	0.5	2.0	0.0	0.0			ball	0.0	1.0	0.0	0.0	0		270	Produces a large cloud of opaque greyish white smoke.
+gun.water	Water Gun	res	1	50.0	1	0	30.0	1	metal.fragments:125		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		271	A large water gun with pumpable pressure. Hold reload to pump!
+gunpowder	Gun Powder	res	1000	0.0	1	1	2.0	10	charcoal:30;sulfur:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		272	Made from Sulfur and Charcoal, a key ingredient of anything that goes bang!
+guntrap	Shotgun Trap	deploy	1	200.0	1	1	30.0	1	wood:500;metal.fragments:250;gears:2;rope:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		273	A shotgun trap triggered by movement, place near doorways and load with handmade shells.
+habrepair	Hab Repair	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		274	Hab repair
+halloween.candy	Halloween Candy	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				1.0	1.0	25.0	0.0	0		275	Some loose halloween candy Collect 10 to upgrade to a Small Loot Bag!
+halloween.lootbag.large	Large Loot Bag	res	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		276	A massive haul. Contains the best halloween loot
+halloween.lootbag.medium	Medium Loot Bag	res	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		277	Contains medium level loot, Collect 10 to upgrade to a Large loot bag, containing the best loot
+halloween.lootbag.small	Small Loot Bag	res	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		278	Open for a surprise, or collect 10 to upgrade to a medium loot bag containing better loot!
+halloween.mummysuit	Mummy Suit	attire	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		279	A mummy suit
+halloween.surgeonsuit	Surgeon Scrubs	attire	1	0.0	1	0	1.0	1	cloth:60;sewingkit:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		280	A bloody surgeon outfit. Protects your entire body and provides good protection while giving off a creepy halloween vibe.
+hammer	Hammer	tool	1	0.0	1	0	15.0	1	wood:100		0	0.5	2.0	0.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		281	A Hammer, used to upgrade building materials. Right-click for the options. You can also pick up deployed objects while the hammer is equipped.
+hammer.salvaged	Salvaged Hammer	tool	1	500.0	1	1	30.0	1	metalpipe:1;metal.fragments:50		0	0.5	2.0	40.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		282	A Hammer made from a bunch of other crap.
+hat.beenie	Beenie Hat	attire	1	0.0	1	0	30.0	1	cloth:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		283	A wooly hat, offering some basic protection from damage and cold for your head.
+hat.boonie	Boonie Hat	attire	1	0.0	1	0	30.0	1	cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		284	A boonie hat, offering minor protection from damage and cold for your head.
+hat.bunnyhat	Bunny Hat	attire	1	0.0	1	0	5.0	1	cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		285	A silly Bunny Hat with wobbly ears to celebrate Easter 2021
+hat.candle	Candle Hat	attire	1	0.0	1	0	30.0	1	cloth:15;lowgradefuel:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		286	A hat with a candle on top. You can turn the candle on in your inventory.
+hat.cap	Baseball Cap	attire	1	0.0	1	0	30.0	1	cloth:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		287	Simple hat for your head. Offers basic protection from damage and the cold.
+hat.dragonmask	Dragon Mask	attire	1	0.0	0	1	5.0	1	cloth:10;skull.wolf:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		288	A special dragon mask to celebrate Chinese New Year
+hat.gas.mask	Gas Mask	attire	1	200.0	0	1	30.0	1	metal.fragments:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		289	A Gas Mask
+hat.miner	Miners Hat	attire	1	0.0	1	1	30.0	1	cloth:15;lowgradefuel:10;metal.fragments:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		290	A leather cap with a flashlight attached. It uses Low Grade Fuel and can be activated from the inventory.
+hat.oxmask	Ox Mask	attire	1	0.0	0	1	5.0	1	cloth:10;skull.wolf:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		291	An Ox mask to celebrate the 2021 Lunar New Year.
+hat.ratmask	Rat Mask	attire	1	0.0	0	1	5.0	1	cloth:10;skull.wolf:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		292	A Beautifully crafted bronze and gold Rat mask to celebrate the 2020 Lunar New Year. This item replaces the wolf headdress.
+hat.wolf	Wolf Headdress	attire	1	0.0	1	1	30.0	1	cloth:10;skull.wolf:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		293	A headdress made out of the scraped out head of a wolf.
+hatchet	Hatchet	tool	1	400.0	1	1	30.0	1	wood:100;metal.fragments:75		0	0.5	2.0	25.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		294	A Hatchet, useful for chopping trees and dismembering corpses.
+hazmatsuit	Hazmat Suit	attire	1	450.0	1	2	20.0	1	tarp:4;sewingkit:2;metal.refined:7		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		295	A hazmat suit made from radiation resistant rubber.
+hazmatsuit.spacesuit	Space Suit	attire	1	450.0	0	2	20.0	1	tarp:4;sewingkit:2;metal.refined:7		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		296	A spacesuit built for harsh conditions.
+hazmatsuit_scientist	Scientist Suit	attire	1	0.0	0	0	1.0	1	tarp:5;sewingkit:2;metal.refined:8		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		297	A hazmat suit made from radiation resistant rubber.
+hazmatsuit_scientist_peacekeeper	Scientist Suit	attire	1	0.0	0	0	1.0	1	tarp:5;sewingkit:2;metal.refined:8		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		298	A hazmat suit made from radiation resistant rubber.
+healingtea	Basic Healing Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				30.0	1.0	0.0	30.0	0		299	A basic healing tea, provides hydration and heals you a small amount over time.
+healingtea.advanced	Advanced Healing Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				55.0	1.0	0.0	30.0	0		300	An advanced healing tea, provides hydration and heals you a moderate amount over time.
+healingtea.pure	Pure Healing Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				85.0	1.0	0.0	30.0	0		301	A pure healing tea, provides hydration and heals you a large amount over time.
+heavy.plate.helmet	Heavy Plate Helmet	attire	1	1000.0	1	2	45.0	1	sheetmetal:2;metal.refined:8		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		302	Offers superior protection at the cost of reduced vision and movement speed.
+heavy.plate.jacket	Heavy Plate Jacket	attire	1	1000.0	1	2	45.0	1	sheetmetal:2;metal.refined:4		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		303	Offers superior protection at the cost of aiming down sights and reduced movement speed.
+heavy.plate.pants	Heavy Plate Pants	attire	1	1000.0	1	2	45.0	1	sheetmetal:1;metal.refined:4		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		304	Offers superior protection at the cost of reduced movement speed.
+hitchtroughcombo	Hitch & Trough	res	1	100.0	1	0	30.0	1	wood:200		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		305	A Hitching post and Trough. Dismounting your horses here will keep them healthy and fed as long as it is kept stocked with food. Livestock will also eat from here if there's not enough grass nearby.
+hobobarrel	Hobo Barrel	deploy	1	0.0	1	0	30.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		306	A vagabond staple. Use this repurposed oil barrel to stay warm.
+hoodie	Hoodie	attire	1	0.0	1	2	30.0	1	cloth:40;sewingkit:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		307	A hoodie.
+horse.armor.roadsign	Roadsign Horse Armor	attire	1	100.0	1	2	30.0	1	roadsigns:4;sewingkit:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		308	A full body armor for a horse. Provides strong protection for you and your steed, at the cost of greatly reduced movement speed.
+horse.armor.wood	Wooden Horse Armor	attire	1	100.0	1	1	30.0	1	rope:2;wood:300		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		309	A full body armor for a horse made of wood. Provides moderate protection for you and your steed, but with a reduction in movement speed.
+horse.saddle	Horse Saddle	attire	1	100.0	0	1	30.0	1	leather:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		310	Having this item allows you to claim a horse in a stable by holding E and selecting the "Claim" option
+horse.saddlebag	Saddle bag	attire	1	100.0	1	1	30.0	1	leather:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		311	Equipping this saddle bag will add extra storage space on your horse
+horse.shoes.advanced	High Quality Horse Shoes	attire	1	100.0	1	2	30.0	1	metal.refined:4		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		312	Equipping these horse shoes will grant your horse additional movement speed
+horse.shoes.basic	Basic Horse Shoes	attire	1	100.0	1	1	30.0	1	metal.fragments:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		313	Equipping these horse shoes will grant your horse additional movement speed
+horsedung	Dung	res	100	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		314	Fresh and fertile.
+horsemeat.burned	Burnt Horse Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				2.0	1.0	10.0	0.0	0		315	Burned horse meat. Eating it will damage your health.
+horsemeat.cooked	Cooked Horse Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				8.0	1.0	45.0	3.0	0		316	Cooked Horse Meat. Eating it will restore some health, hunger, and thirst.
+horsemeat.raw	Raw Horse Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	20.0	0.0	0		317	Raw Horse Meat. Eating it will damage your health, try cooking it first.
+hosetool	Hose Tool	res	1	0.0	1	1	1.0	1	metal.refined:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		318	A tool used to make fluid connections between objects. Aim at an object and click on an input/output handle, then click on another object's input/output handle to form a connection.
+hq.metal.ore	High Quality Metal Ore	res	100	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0	metal.refined:1	319	A rock containing High Quality Metal. Can be smelted in a furnace.
+humanmeat.burned	Burnt Human Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	6.0	0.0	0		320	Burned Meat from a human being. Consuming will damage your health.
+humanmeat.cooked	Cooked Human Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				2.0	1.0	30.0	0.0	0		321	Salty meat from a human being, eating this will restore some hunger and health but reduces hydration. Maybe you should look for a better food source.
+humanmeat.raw	Raw Human Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	5.0	0.0	0		322	Raw human meat. Consuming will damage your health.
+humanmeat.spoiled	Spoiled Human Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	10.0	2.0	0		323	Spoiled Human Meat. Consuming will damage your health.
+icepick.salvaged	Salvaged Icepick	tool	1	500.0	1	2	30.0	1	metalpipe:1;metalblade:5		0	0.5	2.0	40.0	0.0	melee	melee		0.0	1.0	0.0	0.0	0		324	A high-yield resource gathering Icepick.
+innertube	Inner Tube	res	1	0.0	1	1	30.0	1	metal.fragments:75;tarp:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		325	An inflated tube for aquatic activities.
+innertube.horse	Inner Tube	res	1	0.0	0	1	30.0	1	metal.fragments:75;tarp:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		326	An inflated tube for aquatic activities.
+innertube.unicorn	Inner Tube	res	1	0.0	0	1	30.0	1	metal.fragments:75;tarp:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		327	An inflated tube for aquatic activities.
+jacket	Jacket	attire	1	0.0	1	1	30.0	1	cloth:50;sewingkit:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		328	A rugged jacket, will help keep you warm. High cold protection but incompatible with other chest attire.
+jacket.snow	Snow Jacket	attire	1	0.0	1	1	30.0	1	cloth:60;sewingkit:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		329	A thick, high visibility Jacket. It will help keep you warm in any climate.
+jackhammer	Jackhammer	tool	1	300.0	0	2	60.0	1	metalpipe:1;metalblade:5		0	0.5	2.0	15.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		330	A Pneumatic Jackhammer to blast through ore nodes. The sheer power of this device requires no aiming as all weak spots will be instantly destroyed. Works well on human flesh. Can be refilled at a Workbench.
+jackolantern.angry	Jack O Lantern Angry	res	1	0.0	1	0	20.0	1	pumpkin:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		331	A Lantern. Place it where you need light.
+jackolantern.happy	Jack O Lantern Happy	deploy	1	0.0	1	0	20.0	1	pumpkin:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		332	A Lantern. Place it where you need light.
+jar.pickle	Pickles	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		333	Cucumbers in a vinegar bath, jarred by an amateur. Eat at your own risk.
+jumpsuit.suit	Jumpsuit	attire	1	100.0	0	4	15.0	1	cloth:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		334	A Jumpsuit
+kayak	Kayak	res	1	100.0	1	1	30.0	1	metal.fragments:75;wood:200;cloth:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		335	An improvised wooden kayak. Seats two and requires a Paddle to operate.
+keycard_blue	Blue Keycard	tool	1	4.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		336	A keycard with medium level clearance.
+keycard_green	Green Keycard	tool	1	4.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		337	A low level clearance card granting access to basic areas.
+keycard_red	Red Keycard	tool	1	2.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		338	A keycard with advanced clearance, grants access to top level areas
+knife.bone	Bone Knife	weapon	1	100.0	1	0	30.0	1	bone.fragments:30		0	0.5	2.0	16.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		339	Melee weapon crafted from bone fragments. Good for harvesting carcases.
+knife.butcher	Butcher Knife	weapon	1	100.0	0	0	30.0	1	metal.fragments:50		0	0.5	2.0	20.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		340	A sharp butcher knife. Extremely good at harvesting flesh from both dead or alive bodies.
+knife.combat	Combat Knife	weapon	1	100.0	1	1	15.0	1	metal.fragments:25;metal.refined:1		0	0.5	2.0	35.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		341	Combat knife designed for close combat engagements, can attack while sprinting. Best in class at harvesting flesh.
+ladder.wooden.wall	Wooden Ladder	deploy	5	100.0	1	1	30.0	1	wood:300;rope:3		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		342	A ladder will help you climb walls in any base.
+lantern	Lantern	tool	1	100.0	1	0	20.0	1	metal.fragments:25;lowgradefuel:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		343	A Lantern. Place it where you need light, requires low grade fuel to work.
+largecandles	Large Candle Set	res	1	180.0	1	0	15.0	1	fat.animal:20;cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		344	Large Candles
+largemedkit	Large Medkit	med	1	0.0	1	2	15.0	1	syringe.medical:2;lowgradefuel:10		0	0.5	2.0	0.0	0.0				100.0	5.0	0.0	0.0	0		345	A large medkit that heals you to max health over time and stops any bleeding instantly.  Guarantees 100% recovery from the wounded state if placed in your toolbar.
+leather	Leather	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		346	Leather from an animal. Used in many clothing items and more.
+lmg.m249	M249	weapon	1	500.0	0	3	180.0	1	metal.refined:40;riflebody:1;metalspring:6;gears:6	BaseProjectile	100	0.11999999731779099	7.5	64.99999761581421	240.0	gun	ammo.rifle	ak	0.0	1.0	0.0	0.0	0		347	High damage, high rate of fire, belt fed light machine gun.
+lock.code	Code Lock	tool	10	0.0	1	0	30.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		348	An electronic lock. Locked and unlocked with four-digit code.
+lock.key	Key Lock	tool	10	0.0	1	0	15.0	1	wood:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		349	Place on a door to prevent unwelcome guests. You can create a key to share with your friends, don't let it fall in the wrong hands!
+locker	Locker	deploy	1	100.0	1	2	30.0	1	metal.fragments:100;wood:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		350	A locker for keeping your clothes and armor safe!
+longsword	Longsword	weapon	1	250.0	1	2	30.0	1	metalblade:2;metal.fragments:100		0	0.5	2.0	75.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		351	A powerful 2-handed melee weapon with good range and high damage.
+lowgradefuel	Low Grade Fuel	res	500	0.0	1	0	5.0	4	fat.animal:3;cloth:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	1		352	Low Grade Fuel, used to power light sources.
+lunar.firecrackers	Firecracker String	res	5	0.0	0	0	5.0	1	gunpowder:10;metal.fragments:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		353	Happy Lunar New Year!
+mace	Mace	weapon	1	200.0	1	1	30.0	1	wood:100;metal.fragments:50		0	0.5	2.0	60.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		354	A powerful 2-handed melee weapon, It's unique design makes it easier to hit your target when compared to other more traditional weapons.
+machete	Machete	weapon	1	200.0	1	0	30.0	1	wood:100;metal.fragments:40		0	0.5	2.0	35.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		355	A brutal weapon with good range.
+mailbox	Mail Box	deploy	1	0.0	1	0	30.0	1	wood:100;metal.fragments:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		356	A Mailbox that accepts notes. Only you can access the mail due to a one way slit.
+map	Paper Map	tool	1	0.0	0	0	5.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		357	Helps you figure out where you are. You can annotate the map by right-clicking and drawing on it.   Drag the map into your belt bar to make it active. You will then be able to view the map by holding down the map button (G by default).
+mask.balaclava	Improvised Balaclava	attire	1	0.0	1	0	30.0	1	cloth:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		358	A makeshift balaclava. Cost effective protection from the cold, but unremarkable at preventing melee and projectile damage.
+mask.bandana	Bandana Mask	attire	1	0.0	1	0	30.0	1	cloth:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		359	A square of cloth which is tied around the face over the nose and mouth.
+maxhealthtea	Basic Max Health Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		360	A basic health tea, provides hydration and temporarily boosts maximum health a small amount.
+maxhealthtea.advanced	Advanced Max Health Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		361	An advanced health tea, provides hydration and temporarily boosts maximum health a moderate amount.
+maxhealthtea.pure	Pure Max Health Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		362	A pure health tea, provides hydration and temporarily boosts maximum health a large amount.
+meat.boar	Raw Pork	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	60.0	0.0	0		363	Raw pork. Eating it will damage your health, try cooking it first.
+meat.pork.burned	Burnt Pork	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				1.0	1.0	15.0	0.0	0		364	This little piggy has been in the oven for too long.
+meat.pork.cooked	Cooked Pork	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				5.0	1.0	60.0	1.0	0		365	Cooked pork, Eating it will restore some health, hunger, and thirst.
+metal.facemask	Metal Facemask	attire	1	320.0	1	3	45.0	1	leather:50;metal.refined:15;sewingkit:6		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		366	A protective facemask which provides the user with excellent head protection from all forms of attacks.
+metal.fragments	Metal Fragments	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		367	Metal Fragments. Smelted from Metal Ore, used in lots of different crafting recipes.
+metal.ore	Metal Ore	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0	metal.fragments:1	368	A naturally occurring rock containing metal and metal compounds. You can extract this metal using a furnace.
+metal.plate.torso	Metal Chest Plate	attire	1	360.0	1	3	45.0	1	leather:50;metal.refined:18;sewingkit:8		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		369	A metal plate covering your torso, provides excellent protection from all forms of attacks.
+metal.refined	High Quality Metal	res	100	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		370	High quality metal suitable for armor and weapons construction.
+metalblade	Metal Blade	res	20	0.0	1	2	1.0	1	metal.fragments:30;scrap:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		371	A Metal Blade for making melee weapons.
+metalpipe	Metal Pipe	res	20	0.0	1	3	1.0	1	metal.refined:2;scrap:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		372	Metal Pipe.
+metalspring	Metal Spring	res	20	0.0	1	3	1.0	1	metal.refined:2;scrap:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		373	A metal spring. Used to provide motion or resistance in objects.
+minihelicopter.repair	Minicopter	res	1	0.0	0	0	30.0	1	metal.fragments:500		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		374	MC repair dummy
+mining.pumpjack	Pump Jack	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		375	Extracts oil from the ground. Use a Survey Charge to determine the amount of oil available for extraction in any given area.
+mining.quarry	Mining Quarry	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		376	Extracts minerals from the ground. Use a Survey Charge to determine the amount of minerals available for extraction in any given area.
+mixingtable	Mixing Table	deploy	1	100.0	1	1	30.0	1	metal.fragments:200;stones:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		377	Used for mixing recipes.
+modularcarlift	Modular Car Lift	res	1	0.0	1	2	30.0	1	metal.fragments:200;metal.refined:5;gears:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		378	This allows you to modify modular vehicles
+movembermoustache	Movember Moustache	attire	1	0.0	1	0	1.0	1	cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		379	A magnificent moustache (it acts as a hairy bandana) - all proceeds go to Movember, a charity promoting men's health awareness,
+movembermoustachecard	Card Movember Moustache	attire	1	0.0	0	0	1.0	1	cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		380	A fake moustache for Movember
+multiplegrenadelauncher	Multiple Grenade Launcher	weapon	1	200.0	0	3	180.0	1	metal.refined:25;metalpipe:3	BaseLauncher	6	0.4000000059604645	6.0	270.0	60.0	gun	ammo.grenadelauncher.buckshot	tube	0.0	1.0	0.0	0.0	0		381	A 40MM six barrel, semi automatic grenade launcher
+mushroom	Mushroom	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				3.0	1.0	15.0	5.0	0		382	A Mushroom found on the ground. Eating it provides a small boost to health, hunger, and thirst.
+newyeargong	New Year Gong	res	1	100.0	1	0	15.0	1	wood:100;metal.fragments:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		383	Ring in the Lunar new year with a massive gong!
+nightvisiongoggles	Night Vision Goggles	attire	1	900.0	1	2	30.0	1	metal.refined:10;techparts:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		384	Enables vision at nighttime by projecting and amplifying infrared light.The batteries can be recharged at a Lvl 2 workbench. Cannot be worn with a helmet.
+note	Note	res	1	0.0	1	0	5.0	1	wood:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		385	A scrap of paper for leaving notes.
+oretea	Basic Ore Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		386	A basic ore tea, provides hydration and temporarily increases your yield from harvesting ores a small amount.
+oretea.advanced	Advanced Ore Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		387	An advanced ore tea, provides hydration and temporarily increases your yield from ores a moderate amount.
+oretea.pure	Pure Ore Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		388	A pure ore tea, provides hydration and temporarily increases your yield when harvesting ores a large amount.
+paddle	Paddle	weapon	1	300.0	1	0	30.0	1	metal.fragments:15;metalblade:1;wood:200		0	0.5	2.0	30.0	0.0	melee	melee		0.0	1.0	0.0	0.0	0		389	A versatile melee weapon that can also be used to paddle a kayak.
+paddlingpool	Paddling Pool	res	1	100.0	1	0	30.0	1	cloth:100;tarp:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		390	A small inflatable pool that you can fill up with water.
+pants	Pants	attire	1	0.0	1	1	30.0	1	cloth:40;sewingkit:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		391	A pair of pants, highly capable undergarment for your legs. Great all round protection from damage and the elements.
+pants.shorts	Shorts	attire	1	0.0	1	0	30.0	1	cloth:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		392	Trusty pair of shorts, may provide a breeze in undesired places. Worse than their full length counterparts with only basic protection from damage and the elements.
+paper	Paper	res	1000	0.0	0	0	5.0	1	wood:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		393	Paper, a ingredient for Building plan and Note.
+partyhat	Party Hat	attire	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		394	A very stupid looking party hat
+photo	Photograph	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		395	A photograph taken with an instant camera.
+photoframe.landscape	Landscape Photo Frame	res	1	0.0	1	0	30.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		396	A landscape oriented canvas for artists paintings.
+photoframe.large	Large Photo Frame	res	1	0.0	1	0	30.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		397	A large frame for your photos.
+photoframe.portrait	Portrait Photo Frame	res	1	0.0	1	0	30.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		398	A portrait oriented canvas for artists paintings.
+piano	Wheelbarrow Piano	res	1	0.0	1	1	30.0	1	wood:200;metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		399	The Piano is a repurposed wheelbarrow that weighs a ton, but makes up for it with a wide range of notes.
+pickaxe	Pickaxe	tool	1	400.0	1	1	30.0	1	wood:100;metal.fragments:125		0	0.5	2.0	30.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		400	A Pickaxe, useful for gathering ore from rocks.
+pistol.eoka	Eoka Pistol	weapon	1	50.0	1	0	30.0	1	wood:75;metal.fragments:30	FlintStrikeWeapon	1	1.5	2.0	180.0	160.0	gun	ammo.handmade.shell	pistol	0.0	1.0	0.0	0.0	0		401	A very cheap, very ineffective, and very unreliable pistol that fires shells.
+pistol.m92	M92 Pistol	weapon	1	100.0	0	3	60.0	1	semibody:1;metal.refined:25;metalpipe:1;metalspring:1	BaseProjectile	15	0.15000000596046448	2.390000104904175	44.999998807907104	160.0	gun	ammo.pistol	pistol	0.0	1.0	0.0	0.0	0		402	A semi-automatic Pistol. Fires rapidly and with good accuracy. Military Grade
+pistol.nailgun	Nailgun	weapon	1	100.0	1	1	30.0	1	metal.fragments:75;scrap:15	BaseProjectile	16	0.15000000596046448	3.0999999046325684	18.0	160.0	gun	ammo.nailgun.nails	pistol	0.0	1.0	0.0	0.0	0		403	A construction tool turned deadly.
+pistol.python	Python Revolver	weapon	1	100.0	1	2	30.0	1	metalpipe:3;metalspring:1;metal.refined:10	BaseProjectile	6	0.15000000596046448	3.75	55.000001192092896	160.0	gun	ammo.pistol	pistol	0.0	1.0	0.0	0.0	0		404	A High Powered six-shooter.
+pistol.revolver	Revolver	weapon	1	100.0	1	1	30.0	1	metalpipe:1;cloth:25;metal.fragments:125	BaseProjectile	8	0.17499999701976776	3.4000000953674316	34.99999940395355	160.0	gun	ammo.pistol	pistol	0.0	1.0	0.0	0.0	0		405	A standard eight shot revolver.
+pistol.semiauto	Semi-Automatic Pistol	weapon	1	100.0	1	2	30.0	1	semibody:1;metal.refined:6;metalpipe:1	BaseProjectile	10	0.15000000596046448	2.9000000953674316	40.00000059604645	160.0	gun	ammo.pistol	pistol	0.0	1.0	0.0	0.0	0		406	A semi-automatic pistol, fires rapidly and with good accuracy.
+pistol.water	Water Pistol	res	1	50.0	1	0	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0			pistol	0.0	1.0	0.0	0.0	0		407	A small water gun that doesn't require pumping, but has a lower range and output.
+piston1	Low Quality Pistons	res	10	60.0	1	1	10.0	1	metal.fragments:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		408	Low quality pistons for a combustion engine. Pistons convert expanding combustion gases into the motion that turns a crankshaft.
+piston2	Medium Quality Pistons	res	10	100.0	1	2	10.0	1	metal.fragments:70		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		409	Medium quality pistons for a combustion engine. Pistons convert expanding combustion gases into the motion that turns a crankshaft.
+piston3	High Quality Pistons	res	10	140.0	1	3	10.0	1	metal.fragments:120		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		410	High quality pistons for a combustion engine. Pistons convert expanding combustion gases into the motion that turns a crankshaft.
+pitchfork	Pitchfork	weapon	1	100.0	0	0	30.0	1	wood:300;metal.fragments:100		0	0.5	2.0	40.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		411	A 3 pronged pitchfork. Extremely easy to hit targets with.
+planter.large	Large Planter Box	deploy	10	0.0	1	0	30.0	1	wood:200;tarp:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		412	A large planter with enough room to plant 9 seeds.
+planter.small	Small Planter Box	deploy	10	0.0	1	0	30.0	1	wood:100;tarp:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		413	A small planter with enough room to plant 3 seeds.
+plantfiber	Plant Fiber	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		414	Fiber from dead plants. Can be composted.
+pookie.bear	Pookie Bear	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		415	A companion that reminds you of your youth.
+potato	Potato	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				6.0	1.0	125.0	5.0	0		416	Potato.
+powered.water.purifier	Powered Water Purifier	res	3	0.0	1	2	30.0	1	metal.fragments:300;cloth:20;wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		417	A device that converts salt water to fresh water while powered.
+propanetank	Empty Propane Tank	res	20	0.0	1	2	1.0	1	metal.fragments:100;scrap:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		418	Strong metal object.
+pumpkin	Pumpkin	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				8.0	1.0	80.0	30.0	0		419	An edible vegetable that can also be worn as a hat. Eating it provides a small boost to health, hunger, and thirst.
+pumpkinbasket	Pumpkin Basket	res	1	0.0	0	0	1.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		420	A pumpkin basket to help you collect candy much faster during Trick or Treat events with left click. Use right click to throw candy
+radiationremovetea	Rad. Removal Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		421	A tea that removes some radiation.
+radiationremovetea.advanced	Advanced Rad. Removal Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		422	A tea that removes some radiation.
+radiationremovetea.pure	Pure Rad. Removal Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		423	A tea that removes some radiation.
+radiationresisttea	Basic Anti-Rad Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		424	A basic tea that provides hydration and temporarily increases your resistance to radiation a small amount.
+radiationresisttea.advanced	Advanced Anti-Rad Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		425	An advanced tea that provides some hydration and temporarily increases your resistance to radiation a moderate amount.
+radiationresisttea.pure	Pure Anti-Rad Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		426	A pure tea that provides hydration and temporarily increases your resistance to radiation a large amount.
+red.berry	Red Berry	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	5.0	2.0	0		427	A red berry. Can be eaten or used in mixing table recipes to create teas.
+research.table	Research Table	deploy	1	0.0	1	1	30.0	1	metal.fragments:200;scrap:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		428	You can use this table to learn how to permanently craft items you have found in exchange for scrap.
+researchpaper	Research Paper	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		429	Use this item in a Research Bench to create blueprints of items.
+rf.detonator	RF Transmitter	res	1	50.0	1	2	30.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		430	A hand held RF signal broadcaster. Left click to broadcast. Configurable with right mouse.
+rf_pager	RF Pager	res	1	0.0	1	2	20.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		431	An RF Pager. An audible tone will be produced when a signal is picked up on the listening frequency. Can be set to silent mode.
+rifle.ak	Assault Rifle	weapon	1	150.0	1	3	45.0	1	metal.refined:50;wood:200;riflebody:1;metalspring:4	BaseProjectile	30	0.13330000638961792	4.400000095367432	50.0	200.0	gun	ammo.rifle	ak	0.0	1.0	0.0	0.0	0		432	High damage machine rifle.
+rifle.bolt	Bolt Action Rifle	weapon	1	100.0	1	3	45.0	1	metal.refined:20;riflebody:1;metalpipe:3;metalspring:1	BaseProjectile	4	1.7000000476837158	5.0	80.0000011920929	240.0	gun	ammo.rifle	rifle	0.0	1.0	0.0	0.0	0		433	A high powered, highly accurate, long range rifle.
+rifle.l96	L96 Rifle	weapon	1	60.0	0	3	90.0	1	metal.refined:40;riflebody:1;metalpipe:6;metalspring:5	BaseProjectile	5	2.5999999046325684	3.0	80.0000011920929	240.0	gun	ammo.rifle	rifle	0.0	1.0	0.0	0.0	0		434	A military grade high powered, long range rifle with great accuracy.
+rifle.lr300	LR-300 Assault Rifle	weapon	1	150.0	0	3	60.0	1	metal.refined:40;riflebody:1;metalspring:2;weapon.mod.burstmodule:2	BaseProjectile	30	0.11999999731779099	4.0	40.00000059604645	240.0	gun	ammo.rifle	ak	0.0	1.0	0.0	0.0	0		435	Stalk your enemies with this high powered light assault rifle.
+rifle.m39	M39 Rifle	weapon	1	100.0	0	3	30.0	1	riflebody:1;metalspring:4;metal.refined:50	BaseProjectile	20	0.17499999701976776	3.25	50.0	240.0	gun	ammo.rifle	rifle	0.0	1.0	0.0	0.0	0		436	Military grade semi auto rifle
+rifle.semiauto	Semi-Automatic Rifle	weapon	1	100.0	1	2	30.0	1	semibody:1;metalspring:1;metal.fragments:450;metal.refined:4	BaseProjectile	16	0.17499999701976776	4.400000095367432	40.00000059604645	240.0	gun	ammo.rifle	rifle	0.0	1.0	0.0	0.0	0		437	A Semi Automatic Rifle.
+riflebody	Rifle Body	res	10	0.0	0	3	1.0	1	metal.refined:3;scrap:250		0	0.5	2.0	0.0	0.0			rifle	0.0	1.0	0.0	0.0	0		438	The firing mechanism of a rifle. Used in construction of a weapon that can fire 5.56 ammo fully automatic.
+riot.helmet	Riot Helmet	attire	1	150.0	1	1	30.0	1	cloth:10;metal.fragments:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		439	A makeshift riot Helmet. Great at deflecting melee attacks.
+roadsign.gloves	Road Sign Gloves	attire	1	0.0	1	2	30.0	1	leather:20;roadsigns:1;sewingkit:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		440	Gloves made out of metal, offer a good amount of protection to the upper body.
+roadsign.jacket	Road Sign Jacket	attire	1	500.0	1	2	30.0	1	leather:20;roadsigns:2;sewingkit:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		441	A shoddy piece of body armor made from roadsigns.
+roadsign.kilt	Road Sign Kilt	attire	1	150.0	1	2	30.0	1	leather:10;roadsigns:1;sewingkit:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		442	A shoddy piece of leg armor made from roadsigns. Moderate protection from melee and projectiles.
+roadsigns	Road Signs	res	20	0.0	1	3	1.0	1	metal.refined:2;scrap:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		443	Some road signs made of metal.
+rock	Rock	weapon	1	100.0	1	0	5.0	1	stones:10		0	0.5	2.0	10.0	0.0	melee	melee	rock	0.0	1.0	0.0	0.0	0		444	A Rock. The most basic melee weapon and gathering tool.
+rocket.launcher	Rocket Launcher	weapon	1	100.0	1	2	60.0	1	metal.refined:40;metalpipe:4	BaseLauncher	1	2.0	6.1620001792907715	0.0	0.0			tube	0.0	1.0	0.0	0.0	0		445	Unmatched craftsmanship meets devastating firepower.
+rope	Rope	res	50	0.0	0	2	1.0	1	cloth:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		446	A Length of Rope.
+rug	Rug	deploy	1	0.0	1	0	30.0	1	cloth:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		447	A decorative rug that can be placed on walls, floors, and ceilings. Provides comfort when in close proximity.
+rug.bear	Bear Skin Rug	deploy	1	0.0	1	0	30.0	1	leather:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		448	A decorative rug that can be placed on walls, floors, and ceilings. Provides comfort when in close proximity.
+rustige_egg_a	Rustigé Egg - Red	res	1	100.0	1	0	30.0	1	metal.refined:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		449	An exquisite hand crafted gold and diamond egg. When opened, a very special melody can be heard as you observe an intricate representation of your favorite monument.
+rustige_egg_b	Rustigé Egg - Blue	res	1	100.0	1	0	30.0	1	metal.refined:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		450	A beautiful hand crafted white gold and sapphire encrusted egg, with a miniature monument contained inside.
+rustige_egg_c	Rustigé Egg - Purple	res	1	100.0	1	0	30.0	1	metal.refined:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		451	A beautiful hand crafted purple egg with gold lace, a miniature offshore monument is contained inside.
+rustige_egg_d	Rustigé Egg - Ivory	res	1	100.0	1	0	30.0	1	metal.refined:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		452	A beautiful hand crafted Ivory and gold egg, with a miniature monument contained inside.
+rustige_egg_e	Rustigé Egg - Green	res	1	100.0	1	0	30.0	1	metal.refined:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		453	A beautiful hand crafted gold and green egg, with a miniature traincart contained inside.
+salvaged.cleaver	Salvaged Cleaver	weapon	1	250.0	1	1	30.0	1	metal.fragments:50;roadsigns:1		0	0.5	2.0	60.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		454	A powerful 2-handed melee weapon with high damage.
+salvaged.sword	Salvaged Sword	weapon	1	350.0	1	1	30.0	1	metal.fragments:15;metalblade:1		0	0.5	2.0	50.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		455	A powerful melee weapon made from a filed-down wrench. Great durability, good damage.
+samsite	SAM Site	deploy	1	100.0	0	0	60.0	1	metal.refined:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		456	A surface to air rocket site. Requires 25 electricity to function.
+santabeard	Santa Beard	attire	1	0.0	1	0	1.0	1	cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		457	A santa beard. Ho Ho ho. This item acts as a hairy bandana.
+santahat	Santa Hat	attire	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		458	A santa hat. Ho Ho ho.
+scarecrow	Scarecrow	res	5	100.0	1	0	30.0	1	wood:200;cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		459	Get into the halloween spirit with this decorative deployable item.
+scarecrow.suit	Scarecrow Suit	attire	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		460	A spooky scarecrow suit
+scarecrowhead	Scarecrow Wrap	attire	1	0.0	0	0	30.0	1	cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		461	A creepy burlap scarecrow hat
+scientistsuit_heavy	Heavy Scientist Suit	attire	1	0.0	0	0	1.0	1	tarp:5;sewingkit:2;metal.refined:8		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		462	A heavy hazmat suit made from radiation resistant rubber.
+scrap	Scrap	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		463	Scrap can be used in a Research table and Workbench to unlock and research items. Often used as a currency throughout the world.
+scraptea	Basic Scrap Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		464	A basic scrap tea, temporarily increases the amount of scrap you receive from barrels a small amount.
+scraptea.advanced	Advanced Scrap Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		465	An advanced scrap tea, temporarily increases the amount of scrap you receive from barrels a moderate amount.
+scraptea.pure	Pure Scrap Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		466	A pure scrap tea, temporarily increases the amount of scrap you receive from barrels a large amount.
+scraptransportheli.repair	ScrapTransportHeliRepair	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		467	ScrapTransportHeliRepair Dummy
+searchlight	Search Light	deploy	1	0.0	1	2	30.0	1	wood:500;metal.fragments:200		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		468	A Large, wide beam, aimable light source.
+secretlabchair	Secretlab Chair	res	5	0.0	1	1	30.0	1	wood:50;metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		469	A luxurious, comfortable chair for long sessions of CCTV watching.
+seed.black.berry	Black Berry Seed	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		470	These black berry seeds can be planted in the ground and grown to collect additional food.   Planting these seeds in a planter, and then watering them with large quantities of water yields significantly more berries and faster growth.
+seed.blue.berry	Blue Berry Seed	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		471	These blue berry seeds can be planted in the ground and grown to collect additional food.   Planting these seeds in a planter, and then watering them with large quantities of water yields significantly more berries and faster growth.
+seed.corn	Corn Seed	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		472	Corn seeds can be found when picking wild Corn plants. These seeds can be planted in the ground and grown to collect additional food.   Planting these seeds in a planter, and then watering them with large quantities of water yields significantly more corn and faster growth.
+seed.green.berry	Green Berry Seed	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		473	These green berry seeds can be planted in the ground and grown to collect additional food.   Planting these seeds in a planter, and then watering them with large quantities of water yields significantly more Corn and faster groth.
+seed.hemp	Hemp Seed	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		474	Hemp seeds can be found when picking wild Hemp. These seeds can be planted in the ground and grown to collect additional cloth.   Planting these seeds in a planter, and then watering them with large quantities of water yields significantly more cloth and faster growth.
+seed.potato	Potato Seed	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		475	These potato seeds can be planted in the ground and grown to collect additional food.   Planting these seeds in a planter, and then watering them with large quantities of water yields significantly more potatoes and faster growth.
+seed.pumpkin	Pumpkin Seed	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		476	Pumpkin Seeds can be found when picking wild Pumpkin plants. These seeds can be planted in the ground and grown to collect additional food.   Planting these seeds in a planter, and then watering them with large quantities of water yields significantly more pumpkins and faster growth.
+seed.red.berry	Red Berry Seed	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		477	These red berry seeds can be planted in the ground and grown to collect additional food.   Planting these seeds in a planter, and then watering them with large quantities of water yields significantly more berries and faster growth.
+seed.white.berry	White Berry Seed	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		478	These white berry seeds can be planted in the ground and grown to collect additional food.   Planting these seeds in a planter, and then watering them with large quantities of water yields significantly more berries and faster growth.
+seed.yellow.berry	Yellow Berry Seed	food	50	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		479	These yellow berry seeds can be planted in the ground and grown to collect additional food.   Planting these seeds in a planter, and then watering them with large quantities of water yields significantly more berries and faster growth.
+semibody	Semi Automatic Body	res	10	0.0	0	3	1.0	1	metal.refined:3;metal.fragments:150;scrap:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		480	The firing mechanism of a semi automatic weapon.
+sewingkit	Sewing Kit	res	20	0.0	1	3	1.0	1	cloth:20;rope:3		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		481	A Sewing kit. Used to make advanced clothing.
+sheetmetal	Sheet Metal	res	20	0.0	0	3	1.0	1	metal.fragments:200;metal.refined:2;scrap:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		482	Sheet metal scraps.
+shelves	Salvaged Shelves	deploy	10	0.0	1	0	10.0	1	metal.fragments:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		483	Shelves for item stacking
+shirt.collared	Shirt	attire	1	0.0	1	1	30.0	1	cloth:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		484	A smart casual shirt. Might make you look more trustworthy. Moderate clothing for protection against damage and the elements.
+shirt.tanktop	Tank Top	attire	1	0.0	1	0	15.0	1	cloth:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		485	A tank top, comes with free stains. Basic protection, but better than nothing.
+shoes.boots	Boots	attire	1	0.0	1	2	30.0	1	leather:20;metal.fragments:15;sewingkit:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		486	Sturdy work boots to keep your toes safe, you'd feel nothing if you kicked a table leg. Strong protection against the cold and incoming damage.
+shotgun.double	Double Barrel Shotgun	weapon	1	100.0	1	1	40.0	1	metal.fragments:175;metalpipe:2	BaseProjectile	2	0.5	5.5	180.0	110.0	gun	ammo.handmade.shell	shotgun	0.0	1.0	0.0	0.0	0		487	A Shotgun with two barrels allowing two shots to be fired in quick succession before needing to reload.
+shotgun.pump	Pump Shotgun	weapon	1	100.0	1	2	40.0	1	metal.refined:15;metalpipe:2;metalspring:1	BaseProjectile	8	1.100000023841858	5.5	180.0	110.0	gun	ammo.handmade.shell	shotgun	0.0	1.0	0.0	0.0	0		488	A Shotgun. Fires 8 rounds.
+shotgun.spas12	Spas-12 Shotgun	weapon	1	100.0	0	3	60.0	1	metal.refined:20;metalpipe:4;metalspring:3	BaseProjectile	6	0.25	5.800000190734863	135.0	110.0	gun	ammo.handmade.shell	shotgun	0.0	1.0	0.0	0.0	0		489	A semi automatic military issue shotgun
+shotgun.waterpipe	Waterpipe Shotgun	weapon	1	100.0	1	1	30.0	1	wood:150;metal.fragments:75	BaseProjectile	1	2.0	4.5	180.0	110.0	gun	ammo.handmade.shell	shotgun	0.0	1.0	0.0	0.0	0		490	A Shotgun. Fires a single round before reloading.
+shutter.metal.embrasure.a	Metal horizontal embrasure	res	20	100.0	1	2	10.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		491	Static shutter that forms a metal horizontal embrasure over your window frame.
+shutter.metal.embrasure.b	Metal Vertical embrasure	res	20	100.0	1	2	10.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		492	Static shutter that forms a metal vertical embrasure over your window frame.
+shutter.wood.a	Wood Shutters	deploy	20	100.0	1	0	15.0	1	wood:200		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		493	Wood shutters that you can open and close.
+sickle	Sickle	tool	1	400.0	0	0	30.0	1	metal.fragments:200		0	0.5	2.0	30.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		494	A very sharp curved cutting weapon. While its traditional role was to cut grass, this tool is also extremely versatile at cutting throats, perhaps trees, too.
+sign.hanging	Two Sided Hanging Sign	res	5	0.0	1	0	30.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		495	A double sided hanging sign, to attach to buildings.
+sign.hanging.banner.large	Large Banner Hanging	res	5	0.0	1	0	30.0	1	cloth:20;metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		496	A large banner hanging on a wall.
+sign.hanging.ornate	Two Sided Ornate Hanging Sign	res	5	0.0	1	0	30.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		497	A double sided hanging sign, to attach to buildings.
+sign.neon.125x125	Small Neon Sign	res	5	0.0	1	1	15.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		498	A small neon sign!
+sign.neon.125x215	Medium Neon Sign	res	5	0.0	1	1	15.0	1	metal.fragments:200		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		499	A medium neon sign!
+sign.neon.125x215.animated	Medium Animated Neon Sign	res	5	0.0	1	2	15.0	1	metal.fragments:300;metal.refined:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		500	An animated neon sign!
+sign.neon.xl	Large Neon Sign	res	5	0.0	1	1	15.0	1	metal.fragments:250		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		501	A large neon sign!
+sign.neon.xl.animated	Large Animated Neon Sign	res	5	0.0	1	2	15.0	1	metal.fragments:350;metal.refined:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		502	A large, animated neon sign!
+sign.pictureframe.landscape	Landscape Picture Frame	res	5	0.0	1	0	30.0	1	wood:100;cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		503	A landscape oriented canvas for artists paintings.
+sign.pictureframe.portrait	Portrait Picture Frame	res	5	0.0	1	0	30.0	1	wood:100;cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		504	A portrait oriented canvas for artists paintings.
+sign.pictureframe.tall	Tall Picture Frame	res	5	0.0	1	0	30.0	1	wood:150;cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		505	A tall canvas for artists paintings.
+sign.pictureframe.xl	XL Picture Frame	res	5	0.0	1	0	30.0	1	wood:150;cloth:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		506	An extra large canvas for artists paintings.
+sign.pictureframe.xxl	XXL Picture Frame	res	5	0.0	1	0	30.0	1	wood:175;cloth:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		507	A double extra large canvas for artists paintings.
+sign.pole.banner.large	Large Banner on pole	res	5	0.0	1	0	30.0	1	wood:100;metal.fragments:50;cloth:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		508	A large banner hanging on a pole.
+sign.post.double	Double Sign Post	res	5	0.0	1	0	30.0	1	wood:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		509	A double sign post that you can plant into terrain.
+sign.post.single	Single Sign Post	deploy	5	0.0	1	0	30.0	1	wood:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		510	A single sign post that you can plant into terrain.
+sign.post.town	One Sided Town Sign Post	res	5	0.0	1	0	30.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		511	A one sided town sign post, that you can plant into terrain.
+sign.post.town.roof	Two Sided Town Sign Post	res	5	0.0	1	0	30.0	1	wood:100;metal.fragments:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		512	A double sided town sign post, with roof, that you can plant into terrain.
+sign.wooden.huge	Huge Wooden Sign	res	1	0.0	1	0	30.0	1	wood:250		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		513	A 6-meter by 3-meter wooden sign that you can write on.
+sign.wooden.large	Large Wooden Sign	res	1	0.0	1	0	30.0	1	wood:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		514	A 3-meter by 1.5-meter wooden sign that you can write on.
+sign.wooden.medium	Medium Wooden Sign	res	1	0.0	1	0	30.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		515	A 2-meter by 1-meter wooden sign that you can write on.
+sign.wooden.small	Small Wooden Sign	deploy	1	0.0	1	0	30.0	1	wood:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		516	A 1-meter by 0.5-meter wooden sign that you can write on.
+skull.human	Human Skull	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		517	A human skull.
+skull.trophy	Skull Trophy	res	1	100.0	1	0	15.0	1	wood:100;metal.fragments:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		518	A decorative mount that can hold the skull of a friend or foe.
+skull.trophy.jar	Skull Trophy	res	1	100.0	0	0	15.0	1	wood:100;metal.fragments:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		519	A decorative mount that can hold the skull of a friend or foe.
+skull.trophy.jar2	Skull Trophy	res	1	100.0	0	0	15.0	1	wood:100;metal.fragments:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		520	A decorative mount that can hold the skull of a friend or foe.
+skull.trophy.table	Skull Trophy	res	1	100.0	0	0	15.0	1	wood:100;metal.fragments:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		521	A decorative mount that can hold the skull of a friend or foe.
+skull.wolf	Wolf Skull	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		522	A wolf skull.
+skull_fire_pit	Skull Fire Pit	res	1	0.0	1	0	30.0	1	wood:100;skull.human:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		523	Enjoy burning your enemies remnants to ashes with this Halloween exclusive! Provides warmth and light, and you can cook with it.
+skulldoorknocker	Skull Door Knocker	res	1	100.0	1	0	30.0	1	metal.fragments:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		524	A spooky heavy iron door knocker. Its haunted skull will produce flames when distrubed.
+skullspikes	Skull Spikes	deploy	1	100.0	1	0	15.0	1	wood:150;skull.human:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		525	A spike of several skulls. Very spooky.
+skullspikes.candles	Skull Spikes	res	1	100.0	0	0	15.0	1	wood:150;skull.human:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		526	A spike of several skulls. Very spooky.
+skullspikes.pumpkin	Skull Spikes	res	1	100.0	0	0	15.0	1	wood:150;skull.human:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		527	A spike of several skulls. Very spooky.
+sled	Sled	res	1	100.0	0	1	20.0	1	wood:500		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		528	A wooden sled to quickly travel down snowy hills.
+sled.xmas	Sled	res	1	100.0	0	1	20.0	1	wood:500		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		529	A wooden sled to quickly travel down snowy hills.
+sleepingbag	Sleeping Bag	deploy	1	100.0	1	0	30.0	1	cloth:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		530	A sleeping bag. Placing this will give you or an assigned player a place to respawn, with a long cooldown.
+small.oil.refinery	Small Oil Refinery	deploy	1	0.0	1	2	30.0	1	wood:200;metal.fragments:500;lowgradefuel:250		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		531	A small refinery which can produce Low Grade Fuel from Crude Oil.
+smallcandles	Small Candle Set	deploy	1	60.0	1	0	15.0	1	fat.animal:10;cloth:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		532	Small Candles
+smallwaterbottle	Small Water Bottle	food	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		533	A Small Water Bottle. Left click to drink, right click to fill from water sources, or to pour out.
+smart.alarm	Smart Alarm	res	5	0.0	1	2	30.0	1	metal.refined:3;techparts:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		534	Sends notifications to your phone when powered on.
+smart.switch	Smart Switch	res	5	0.0	1	2	30.0	1	metal.refined:3;techparts:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		535	A smart electric switch.
+smg.2	Custom SMG	weapon	1	100.0	1	2	30.0	1	metal.refined:8;smgbody:1;metalspring:1	BaseProjectile	30	0.10000000149011612	4.0	30.000001192092896	160.0	gun	ammo.pistol	ak	0.0	1.0	0.0	0.0	0		536	A rapid-firing Machine Gun. Sacrifices accuracy and distance for speed.
+smg.mp5	MP5A4	weapon	1	150.0	1	3	30.0	1	metal.refined:15;smgbody:1;metalspring:2	BaseProjectile	30	0.10000000149011612	4.0	37.5	160.0	gun	ammo.pistol	ak	0.0	1.0	0.0	0.0	0		537	A medium damage machine gun.
+smg.thompson	Thompson	weapon	1	100.0	1	2	30.0	1	metal.refined:10;wood:100;smgbody:1;metalspring:1	BaseProjectile	20	0.12999999523162842	4.0	37.5	160.0	gun	ammo.pistol	ak	0.0	1.0	0.0	0.0	0		538	A medium damage machine gun.
+smgbody	SMG Body	res	10	0.0	0	3	1.0	1	metal.refined:3;scrap:75		0	0.5	2.0	0.0	0.0			ak	0.0	1.0	0.0	0.0	0		539	The firing mechanism of a submachinegun. Used in construction of a weapon that can fire pistol ammo fully automatic.
+snowball	Snowball	weapon	1	100.0	0	0	1.0	1			0	0.5	2.0	30.0	0.0	melee	melee		0.0	1.0	0.0	0.0	0		540	A snowball, throw it!
+snowballgun	Snowball Gun	weapon	1	200.0	0	3	180.0	1	metal.refined:25;metalpipe:3	SnowballGun	50	0.15000000596046448	1.0	0.0	0.0				0.0	1.0	0.0	0.0	0		541	Load snowballs and lay waste to your foes with Christmas cheer.
+snowmachine	Snow Machine	res	1	100.0	1	1	30.0	1	metal.fragments:125;lowgradefuel:30;metalpipe:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		542	A machine which will blanket the surrounding terrain in snow.
+snowman	Snowman	res	5	100.0	1	0	30.0	1	charcoal:50;cloth:20;metal.fragments:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		543	Get into the holiday spirit with this decorative snowman
+sofa	Sofa	res	2	0.0	1	0	30.0	1	wood:100;cloth:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		544	A comfortable old sofa. A decorative item which provides comfort and seats two.
+sparkplug1	Low Quality Spark Plugs	res	20	60.0	1	1	10.0	1	metal.fragments:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		545	Low quality spark plugs for a combustion engine. Spark plugs ignite the fuel/air mixture to move the pistons.
+sparkplug2	Medium Quality Spark Plugs	res	20	100.0	1	2	10.0	1	metal.fragments:70		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		546	Medium quality spark plugs for a combustion engine. Spark plugs ignite the fuel/air mixture to move the pistons.
+sparkplug3	High Quality Spark Plugs	res	20	140.0	1	3	10.0	1	metal.fragments:120		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		547	High quality spark plugs for a combustion engine. Spark plugs ignite the fuel/air mixture to move the pistons.
+spear.stone	Stone Spear	weapon	1	80.0	1	0	10.0	1	spear.wooden:1;stones:20		0	0.5	2.0	35.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		548	A stone-tipped wooden Spear. Slightly longer range.
+spear.wooden	Wooden Spear	weapon	1	100.0	1	0	30.0	1	wood:300		0	0.5	2.0	25.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		549	Primitive weapon, perfect for hunting your foes. Can be upgraded to Stone Spear.
+spiderweb	Spider Webs	res	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		550	Giant Cobwebs which can be hung against both a ceiling and a wall.
+spikes.floor	Wooden Floor Spikes	deploy	10	0.0	1	0	30.0	1	wood:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		551	A set of spikes that will slow down and hurt anyone that walks over them.
+spinner.wheel	Spinning Wheel	deploy	1	0.0	1	0	20.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		552	An interactive spinning wheel.
+spookyspeaker	Spooky Speaker	res	1	100.0	1	0	30.0	1	wood:400;metal.fragments:100;cloth:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		553	Frighten your guests with creepy and spooky halloween sounds!
+stash.small	Small Stash	deploy	5	0.0	1	0	15.0	1	cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		554	A hidden, burried stash to keep your items safe. After placing, return to the stash and aim at the ground where you hid it and it will reveal itself.
+sticks	Sticks	res	100	0.0	0	0	1.0	1	wood:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		555	Some long, some short.
+stocking.large	SUPER Stocking	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		556	A SUPER Stocking. Hang it by a fire and you might just get an awesome gift!
+stocking.small	Small Stocking	res	5	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		557	A small stocking. Hang it by a fire and you might just get a gift! Collect 6 to upgrade to a SUPER Stocking.
+stone.pickaxe	Stone Pickaxe	tool	1	100.0	1	0	15.0	1	wood:200;stones:100		0	0.5	2.0	17.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		558	Primitive tool used for harvesting Stone, Metal ore and Sulfur ore.
+stonehatchet	Stone Hatchet	tool	1	100.0	1	0	15.0	1	wood:200;stones:100		0	0.5	2.0	15.0	0.0	melee	melee	tool	0.0	1.0	0.0	0.0	0		559	Primitive tool used for harvesting wood from trees and logs.
+stones	Stones	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		560	Harvested from rocks using tools, basic building material.
+storage.monitor	Storage Monitor	deploy	1	0.0	1	2	30.0	1	metal.refined:3;techparts:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		561	The Storage Monitor attaches to the Tool Cupboard and Large Storage Box to monitor the container contents. Output sends a pulse when the container is updated.
+strobelight	Strobe Light	res	1	60.0	1	0	15.0	1	metal.fragments:100;metal.refined:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		562	A flashing light, 3 speeds. Causes seizures.
+sulfur	Sulfur	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		563	Sulfur is commonly used in gunpowder, medicine, and matches. Matches release sulfur dioxide when they burn, giving them their smell. Sulfur is an essential component to living cells. Many proteins contain sulfur. It is also used as a pesticide on organic farms.
+sulfur.ore	Sulfur Ore	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0	sulfur:1	564	A rock containing sulfur. The sulfur can be extracted using a furnace.
+sunglasses	Sunglasses	attire	1	0.0	1	0	15.0	1	metal.fragments:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		565	A pair of sunglasses. Functional and stylish!
+sunglasses02black	Sunglasses	attire	1	0.0	0	0	15.0	1	metal.fragments:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		566	A pair of sunglasses. Functional and stylish!
+sunglasses02camo	Sunglasses	attire	1	0.0	0	0	15.0	1	metal.fragments:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		567	A pair of sunglasses. Functional and stylish!
+sunglasses02red	Sunglasses	attire	1	0.0	0	0	15.0	1	metal.fragments:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		568	A pair of sunglasses. Functional and stylish!
+sunglasses03black	Sunglasses	attire	1	0.0	0	0	15.0	1	metal.fragments:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		569	A pair of sunglasses. Functional and stylish!
+sunglasses03chrome	Sunglasses	attire	1	0.0	0	0	15.0	1	metal.fragments:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		570	A pair of sunglasses. Functional and stylish!
+sunglasses03gold	Sunglasses	attire	1	0.0	0	0	15.0	1	metal.fragments:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		571	A pair of sunglasses. Functional and stylish!
+supply.signal	Supply Signal	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		572	Purple signal smoke. Use to mark a location for an airdrop.
+surveycharge	Survey Charge	res	10	0.0	1	2	15.0	1	gunpowder:30;cloth:5;metal.fragments:10;lowgradefuel:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		573	Use this on the terrain to see which resources are available for mining.
+syringe.medical	Medical Syringe	med	2	0.0	1	2	10.0	1	cloth:15;metal.fragments:10;lowgradefuel:10		0	0.5	2.0	0.0	0.0				15.0	1.0	0.0	0.0	0		574	Heal yourself or others with this syringe. Left-click heals you, right-click heals a target.
+table	Table	deploy	1	0.0	1	0	30.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		575	Every home needs a table. A decorative item which provides comfort when in close proximity.
+tactical.gloves	Tactical Gloves	attire	1	0.0	0	0	30.0	1	leather:20;sewingkit:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		576	Military issue tactical gloves provide protection as well as weapon stabilization leading to higher accuracy when used.
+target.reactive	Reactive Target	deploy	1	0.0	1	1	30.0	1	wood:100;metal.fragments:150;gears:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		577	A reactive target that knocks down when hit, can be reset.
+targeting.computer	Targeting Computer	res	64	0.0	0	3	1.0	1	techparts:5;metal.refined:2;metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		578	A computer loaded with software that can analyze a video and produce rotational deltas to individual objects contained in the feed.
+tarp	Tarp	res	20	0.0	0	2	1.0	1	cloth:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		579	A waterproof tarp.
+techparts	Tech Trash	res	50	0.0	0	3	1.0	1	metal.refined:2;scrap:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		580	A collection of random tech parts.
+telephone	Telephone	res	1	0.0	1	1	30.0	1	wood:50;metal.fragments:100;techparts:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		581	Use the telephone to call other telephones on the island!
+tool.binoculars	Binoculars	tool	1	0.0	1	0	30.0	1	metal.fragments:40		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		582	Binoculars allowing you to see objects at great length.
+tool.camera	Camera	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		583	A camera. Take screenshots with primary fire, zoom in and out with secondary fire, and lock focus with third fire.
+tool.instant_camera	Instant Camera	res	1	30.0	1	0	30.0	1	gears:1;metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		584	An instant camera. Take photos with primary fire, zoom in and out with secondary fire, and change focus mode with reload.
+toolgun	Garry's Mod Tool Gun	res	1	0.0	1	0	15.0	1	wood:100;metal.fragments:20		0	0.5	2.0	0.0	0.0	melee	melee		0.0	1.0	0.0	0.0	0		585	Celebrating 15 Years of Garry's Mod! Use this tool gun to upgrade building parts. Right-click for the options. You can also pick up deployed objects while the hammer is equipped.
+torch	Torch	tool	1	50.0	1	0	30.0	1	wood:30;cloth:1;lowgradefuel:1		0	0.5	2.0	5.0	0.0	melee	melee	club	0.0	1.0	0.0	0.0	0		586	A Torch. Lights your way at night and can be used as a weapon.
+trap.bear	Snap Trap	deploy	3	200.0	1	1	30.0	1	metal.fragments:50;gears:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		587	A metal trap that can injure or even kill people when stepped on. Can be picked up after been triggered.
+trap.landmine	Homemade Landmine	deploy	5	0.0	1	2	20.0	1	metal.fragments:50;gunpowder:30		0	0.5	2.0	50.0	0.0	explosive	blast		0.0	1.0	0.0	0.0	0		588	Homemade Landmine. If you stand on one, you can ask a friend to disarm it before it explodes.
+tshirt	T-Shirt	attire	1	0.0	1	1	30.0	1	cloth:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		589	A tshirt, simple undergarment. Good protection from damage and the elements.
+tshirt.long	Longsleeve T-Shirt	attire	1	0.0	1	1	30.0	1	cloth:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		590	Long sleeve tshirt, versatile clothing for protection against damage and the elements.
+tunalight	Tuna Can Lamp	deploy	1	100.0	1	0	20.0	1	can.tuna.empty:1;wood:20;lowgradefuel:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		591	A makeshift wall light. Still smells faintly of fish.
+twitch.headset	Headset	attire	1	0.0	1	0	30.0	1	cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		592	Every gamer needs a headset! - Gained from Rust's first Twitch drop event.
+twitchsunglasses	Purple Sunglasses	attire	1	0.0	1	0	15.0	1	metal.fragments:30		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		593	Sunglasses - Gained from Rust's first Twitch drop.
+valve1	Low Quality Valves	res	15	60.0	1	1	10.0	1	metal.fragments:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		594	Low quality poppet valves for a combustion engine. Valves control the intake and exhaust flow.
+valve2	Medium Quality Valves	res	15	100.0	1	2	10.0	1	metal.fragments:70		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		595	Medium quality poppet valves for a combustion engine. Valves control the intake and exhaust flow.
+valve3	High Quality Valves	res	15	140.0	1	3	10.0	1	metal.fragments:120		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		596	High quality poppet valves for a combustion engine. Valves control the intake and exhaust flow.
+vehicle.1mod.cockpit	Cockpit Vehicle Module	res	1	360.0	1	2	30.0	1	metal.fragments:150;wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		597	Single module cockpit for a driver and one passenger.
+vehicle.1mod.cockpit.armored	Armored Cockpit Vehicle Module	res	1	700.0	1	3	30.0	1	metal.fragments:150;metal.refined:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		598	Single module armored cockpit for a driver and one passenger.
+vehicle.1mod.cockpit.with.engine	Cockpit With Engine Vehicle Module	res	1	425.0	1	2	30.0	1	metal.fragments:150;metal.refined:5;wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		599	Single module cockpit for a driver and one passenger, with a small engine.
+vehicle.1mod.engine	Engine Vehicle Module	res	1	300.0	1	2	30.0	1	metal.fragments:100;metal.refined:3		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		600	Single module large engine.
+vehicle.1mod.flatbed	Flatbed Vehicle Module	res	1	250.0	1	2	30.0	1	metal.fragments:100;wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		601	Single module flatbed.
+vehicle.1mod.passengers.armored	Armored Passenger Vehicle Module	res	1	675.0	1	3	30.0	1	metal.fragments:150;metal.refined:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		602	Single module armored seating for two passengers.
+vehicle.1mod.rear.seats	Rear Seats Vehicle Module	res	1	275.0	1	2	30.0	1	metal.fragments:150;wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		603	Single module seating for two passengers.
+vehicle.1mod.storage	Storage Vehicle Module	res	1	275.0	1	2	30.0	1	metal.fragments:50;wood:125		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		604	Single module storage.
+vehicle.1mod.taxi	Taxi Vehicle Module	res	1	295.0	1	2	30.0	1	metal.fragments:175;wood:125;metal.refined:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		605	Single module seating for two passengers, with protection at the front.
+vehicle.2mod.flatbed	Large Flatbed Vehicle Module	res	1	325.0	1	2	30.0	1	metal.fragments:150;wood:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		606	Dual module large flatbed.
+vehicle.2mod.fuel.tank	Fuel Tank Vehicle Module	res	1	325.0	1	2	30.0	1	metal.fragments:175;wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		607	Dual module large fuel tank.
+vehicle.2mod.passengers	Passenger Vehicle Module	res	1	525.0	1	2	30.0	1	metal.fragments:175;wood:125		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		608	Dual module seating.
+vehicle.chassis	Generic vehicle chassis	res	1	300.0	0	1	1.0	1	metal.refined:1;gears:1;metalspring:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		0	Generic vehicle chassis
+vehicle.chassis.2mod	Small Chassis	res	1	0.0	0	1	1.0	1	metal.refined:20;gears:6;metalspring:4		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		609	Two-socket vehicle chassis.
+vehicle.chassis.3mod	Medium Chassis	res	1	0.0	0	1	1.0	1	metal.refined:30;gears:8;metalspring:4		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		610	Three-socket vehicle chassis.
+vehicle.chassis.4mod	Large Chassis	res	1	0.0	0	1	1.0	1	metal.refined:40;gears:8;metalspring:4		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		611	Four-socket vehicle chassis.
+vehicle.module	Generic vehicle module	res	1	300.0	0	2	30.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		0	Generic vehicle module
+vending.machine	Vending Machine	deploy	1	100.0	1	1	30.0	1	metal.refined:20;gears:3		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		612	Trade your goods with other players safely by creating sell and buy orders.    If a raider gains access to the rear panel, they will have free reign over all of your goodies. Keep it safe.
+wall.external.high	High External Wooden Wall	deploy	10	0.0	1	1	30.0	3	wood:4000		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		613	A high wooden wall used to keep people off your property.
+wall.external.high.ice	High Ice Wall	res	10	0.0	0	2	30.0	3	stones:3000		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		614	A very high ice wall to protect your property.
+wall.external.high.stone	High External Stone Wall	deploy	10	0.0	1	2	30.0	3	stones:4000;sheetmetal:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		615	A high stone wall used to keep people off your property.
+wall.frame.cell	Prison Cell Wall	res	10	100.0	1	2	30.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		616	A prison cell wall.
+wall.frame.cell.gate	Prison Cell Gate	res	1	100.0	1	2	30.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		617	A prison cell gate to lock things behind bars
+wall.frame.fence	Chainlink Fence	res	10	100.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		618	A Chainlink Fence.
+wall.frame.fence.gate	Chainlink Fence Gate	res	1	100.0	1	1	30.0	1	metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		619	A Chainlink Fence Gate.
+wall.frame.garagedoor	Garage Door	deploy	1	100.0	1	2	30.0	1	metal.fragments:300;gears:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		620	A garage door that rolls up and down.
+wall.frame.netting	Netting	res	5	100.0	1	0	30.0	1	rope:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		621	Netting you can climb.
+wall.frame.shopfront	Shop Front	deploy	1	100.0	1	0	30.0	1	wood:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		622	A shop front to do commerce.
+wall.frame.shopfront.metal	Metal Shop Front	deploy	1	100.0	1	1	30.0	1	metal.fragments:250		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		623	A bulletproof shop front for secure trades.
+wall.graveyard.fence	Graveyard Fence	res	10	0.0	1	0	30.0	1	stones:250;metal.fragments:75		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		624	A Spooky Fence
+wall.ice.wall	Short Ice Wall	res	10	0.0	0	1	30.0	1	stones:300		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		625	A short wall made of solid ice.
+wall.window.bars.metal	Metal Window Bars	res	10	100.0	1	1	15.0	1	metal.fragments:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		626	Metal window bars made to fit a normal sized window.
+wall.window.bars.toptier	Reinforced Glass Window	res	10	100.0	1	3	15.0	1	metal.refined:4		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		627	Window bars to fit a standard window. These bars are made out of reinforced metal and contain a thick surround to protect from incoming projectiles.
+wall.window.bars.wood	Wooden Window Bars	res	10	100.0	1	0	15.0	1	wood:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		628	Window bars made out of wood. They'll stop people climbing through your window, but probably not for very long.
+wall.window.glass.reinforced	Strengthened Glass Window	res	10	100.0	1	2	15.0	1	metal.fragments:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		629	Strengthened Glass Window
+watchtower.wood	Watch Tower	deploy	5	0.0	1	1	30.0	1	wood:250		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		630	A high wooden watchtower with a ladder
+water	Water	res	2147483647	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				5.0	1.0	0.0	30.0	0		631	Water. Drinking it will alleviate your thirst.
+water.barrel	Water Barrel	deploy	1	100.0	1	0	30.0	1	wood:250;tarp:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		632	A storage container for water. Can output 10ml of water a second via a hose.
+water.catcher.large	Large Water Catcher	deploy	1	0.0	1	2	30.0	1	wood:500;metal.fragments:200;tarp:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		633	Collects drinkable water from the air via rain and dew. Can be connected to other entities to provide water, 20ml a second.
+water.catcher.small	Small Water Catcher	deploy	1	0.0	1	1	30.0	1	wood:100;metal.fragments:50;tarp:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		634	Collects drinkable water from the air via rain and dew. Can be connected to other entities to provide water, 20ml a second.
+water.purifier	Water Purifier	deploy	1	0.0	1	0	30.0	1	propanetank:1;metal.fragments:15;cloth:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		635	A Water Purifier. Place overtop of a campfire. Will provide clean, drinkable water from salty, or stagnant water.
+water.salt	Salt Water	res	2147483647	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		636	Water with a high salt content. Consuming will damage your health.
+waterjug	Water Jug	res	1	0.0	0	0	1.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		637	A large jerry can for all kinds of water. Holds up to 5000ml. Careful not to throw it all away!
+waterpump	Water Pump	res	3	0.0	1	2	30.0	1	wood:250;metal.fragments:200;gears:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		638	Can be placed in a water source to collect that water while powered. Can be connected to other Water entities.
+weapon.mod.8x.scope	Variable Zoom Scope	res	1	0.0	0	3	30.0	1	metal.refined:80		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		639	A large military-grade scope that can be configured from 4x zoom to 16x zoom.
+weapon.mod.flashlight	Weapon flashlight	res	1	0.0	1	1	30.0	1	metal.refined:3		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		640	Attaches to a weapon. Provides user with a beam of light. Pressing F (default) to toggle light.
+weapon.mod.holosight	Holosight	res	1	0.0	1	2	30.0	1	metal.refined:12;techparts:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		641	Uses laser projection to create a holographic sight which is always pointing at the target regardless of view angle.
+weapon.mod.lasersight	Weapon Lasersight	res	1	0.0	1	3	30.0	1	metal.refined:3;techparts:1		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		642	Attaches to a weapon. Provides user with a guiding laser and reduces weapon sway.
+weapon.mod.muzzleboost	Muzzle Boost	res	1	100.0	1	2	30.0	1	metal.refined:10		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		643	Increases weapon fire rate by channeling gasses back into the weapon cycling it faster, at the cost of bullet accuracy.
+weapon.mod.muzzlebrake	Muzzle Brake	res	1	200.0	1	2	30.0	1	metal.refined:8		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		644	Lowers recoil felt by the operator but can make bullet path more unpredictable and dealing slightly less damage to your foes.
+weapon.mod.silencer	Military Silencer	res	1	100.0	0	3	30.0	1	metal.refined:15		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		645	Significantly reduces the sound of gunfire, and completely removes any visible muzzle flash.
+weapon.mod.simplesight	Simple Handmade Sight	res	1	0.0	1	1	30.0	1	metal.refined:6		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		646	A poorly made sight, slightly better than iron sights.
+weapon.mod.small.scope	8x Zoom Scope	res	1	0.0	1	3	30.0	1	metal.refined:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		647	A small 8x zoom scope.
+white.berry	White Berry	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	5.0	2.0	0		648	A white berry. Can be eaten or used in mixing table recipes to create teas.
+wiretool	Wire Tool	tool	1	0.0	1	1	1.0	1	metal.refined:2		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		649	A tool used to make connections between electrical objects. Aim at an object and click on an input/output handle, then click on another object's input/output handle to form a connection. Holding right mouse will clear or cancel a connection.
+wolfmeat.burned	Burnt Wolf Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				1.0	1.0	15.0	0.0	0		650	Spoiled Wolf Meat. Consuming will damage your health.
+wolfmeat.cooked	Cooked Wolf Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				5.0	1.0	60.0	1.0	0		651	Cooked Wolf Meat. Eating it will restore some health, hunger, and thirst.
+wolfmeat.raw	Raw Wolf Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	20.0	0.0	0		652	Raw Wolf Meat. Eating it will damage your health, try cooking it first.
+wolfmeat.spoiled	Spoiled Wolf Meat	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	10.0	2.0	0		653	Spoiled Wolf Meat. Consuming will damage your health.
+wood	Wood	res	1000	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	1		654	Wood. Collected from trees and used in many crafting recipes. It's also needed to cook in camp-fires.
+wood.armor.helmet	Wood Armor Helmet	attire	1	100.0	1	0	20.0	1	cloth:15;wood:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		655	A shoddy helmet made from simple materials, provides some basic protection from melee and ranged attacks.
+wood.armor.jacket	Wood Chestplate	attire	1	75.0	1	0	30.0	1	cloth:20;wood:250		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		656	A shoddy piece of body armor made from simple materials, provides some basic protection from melee and ranged attacks.
+wood.armor.pants	Wood Armor Pants	attire	1	100.0	1	0	20.0	1	cloth:15;wood:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		657	A shoddy piece of leg armor made from simple materials, provides some basic protection from melee and ranged attacks.
+woodcross	Wooden Cross	res	1	100.0	0	0	30.0	1	wood:400		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		658	A wooden cross marking the remains of an unknown soul
+woodtea	Basic Wood Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		659	A basic wood tea, temporarily increases the yield from cutting trees a small amount.
+woodtea.advanced	Advanced Wood Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		660	An advanced wood tea, temporarily increases the yield from cutting trees a moderate amount.
+woodtea.pure	Pure Wood Tea	food	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	30.0	0		661	A pure wood tea, temporarily increases the yield from cutting trees a large amount.
+workbench1	Workbench Level 1	deploy	1	1.0	1	0	30.0	1	wood:500;metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		662	This allows you to craft and unlock items requiring workbench level 1
+workbench2	Workbench Level 2	deploy	1	1.0	1	1	45.0	1	metal.fragments:500;metal.refined:20;basicblueprintfragment:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		663	This allows you to craft and unlock items requiring workbench level 2
+workbench3	Workbench Level 3	deploy	1	1.0	1	2	60.0	1	metal.fragments:1000;metal.refined:100;advancedblueprintfragment:5		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		664	This allows you to craft and unlock items requiring workbench level 3
+workcart	Work Cart	res	1	0.0	0	1	30.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		665	A service train designed to run on an underground rail system.
+wrappedgift	Wrapped Gift	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		666	A lazily wrapped gift.
+wrappingpaper	Wrapping Paper	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		667	Use this to conceal any item in a lazily wrapped gift
+xmas.decoration.baubels	Decorative Baubels	res	1	0.0	0	0	1.0	1	metal.fragments:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		668	Decorative Baubels you can hang on your Christmas tree
+xmas.decoration.candycanes	Decorative Plastic Candy Canes	res	1	0.0	0	0	1.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		669	Decorative Plastic Candy Canes you can hang on your Christmas tree
+xmas.decoration.gingerbreadmen	Decorative Gingerbread Men	res	1	0.0	0	0	1.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		670	Decorative Gingerbread Men you can hang on your Christmas tree
+xmas.decoration.lights	Tree Lights	res	1	0.0	0	0	1.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		671	A tree isn't complete without colorful lights!
+xmas.decoration.pinecone	Decorative Pinecones	res	1	0.0	0	0	1.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		672	Decorative Pinecones you can hang on your Christmas tree
+xmas.decoration.star	Star Tree Topper	res	1	0.0	0	0	1.0	1	metal.fragments:150		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		673	A golden star to top off your Christmas Tree
+xmas.decoration.tinsel	Decorative Tinsel	res	1	0.0	0	0	1.0	1	wood:100		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		674	Decorative Tinsel you can hang on your Christmas tree
+xmas.door.garland	Festive Doorway Garland	res	10	0.0	1	0	30.0	1	cloth:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		675	A Festive decoration to spruce up your  doorway during the holdiays!
+xmas.lightstring	Christmas Lights	res	20	100.0	1	0	30.0	1	metal.fragments:25;lowgradefuel:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		676	A string of colored lights to decorate your home
+xmas.lightstring.advanced	Deluxe Christmas Lights	res	150	100.0	1	0	10.0	10	metal.fragments:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		677	Colored, animated, powered Lights that can be deployed point by point to light up your base.
+xmas.present.large	Large Present	res	1	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		678	A Large Present, the best there is. Unwrap it now!
+xmas.present.medium	Medium Present	res	5	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		679	A medium present, might be good! Collect 5 to upgrade to a larger present.
+xmas.present.small	Small Present	res	10	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		680	A small stocking stuffer present, Collect 10 to upgrade to a larger present.
+xmas.tree	Christmas Tree	deploy	1	100.0	0	0	10.0	1	wood:100;cloth:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		681	Get into the holiday spirit with this decorative Christmas tree
+xmas.window.garland	Festive Window Garland	res	10	0.0	1	0	30.0	1	cloth:25		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		682	A Festive decoration to spruce up your windows during the holdiays!
+xmasdoorwreath	Christmas Door Wreath	res	1	100.0	1	0	30.0	1	cloth:20		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		683	Get into the christmas spirit with this holiday door wreath.
+xylophone	Xylobone	res	1	0.0	1	1	30.0	1	bone.fragments:50		0	0.5	2.0	0.0	0.0				0.0	1.0	0.0	0.0	0		684	A selection of bones that were “acquired” for their acoustic attributes. Play a lullaby for your camp with these soothing tones.
+yellow.berry	Yellow Berry	food	20	0.0	0	0	1.0	1			0	0.5	2.0	0.0	0.0				0.0	1.0	5.0	2.0	0		685	A yellow berry. Can be eaten or used in mixing table recipes to create teas.
